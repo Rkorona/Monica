@@ -4721,36 +4721,6 @@
     ]
   },
   {
-    "name": "exchange_skip_extension",
-    "type": "string",
-    "values": {
-      "text": "%d 項 · Passkey 含未知或格式無效的擴充功能"
-    },
-    "arguments": [
-      "integer"
-    ]
-  },
-  {
-    "name": "exchange_skip_prf",
-    "type": "string",
-    "values": {
-      "text": "%d 項 · Passkey 含暫不支援的加密衍生擴充功能（PRF / hmac-secret）"
-    },
-    "arguments": [
-      "integer"
-    ]
-  },
-  {
-    "name": "exchange_skip_blob",
-    "type": "string",
-    "values": {
-      "text": "%d 項 · Passkey 含暫不支援的附加資料（credBlob / largeBlob）"
-    },
-    "arguments": [
-      "integer"
-    ]
-  },
-  {
     "name": "exchange_skip_payment",
     "type": "string",
     "values": {
@@ -18113,22 +18083,6 @@
     "type": "string",
     "values": {
       "text": "使用卡面"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_unlock_confirmation",
-    "type": "string",
-    "values": {
-      "text": "我已誠信付款，確認解鎖Monica plus"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_unlock_confirm_button",
-    "type": "string",
-    "values": {
-      "text": "確認解鎖"
     },
     "arguments": []
   },
@@ -38771,14 +38725,6 @@
     "arguments": []
   },
   {
-    "name": "sync_backup_plus_hint",
-    "type": "string",
-    "values": {
-      "text": "升級 Monica Plus 解鎖更多雲同步功能"
-    },
-    "arguments": []
-  },
-  {
     "name": "database_folder_management_title",
     "type": "string",
     "values": {
@@ -39792,186 +39738,10 @@
     "arguments": []
   },
   {
-    "name": "monica_plus_title",
-    "type": "string",
-    "values": {
-      "text": "Monica Plus"
-    },
-    "arguments": []
-  },
-  {
-    "name": "monica_plus_card_desc",
-    "type": "string",
-    "values": {
-      "text": "求各位股東入資，月收益10塊，買不起token了，要餓死了😭😭😭😭"
-    },
-    "arguments": []
-  },
-  {
-    "name": "click_to_pay",
-    "type": "string",
-    "values": {
-      "text": "點按付款"
-    },
-    "arguments": []
-  },
-  {
-    "name": "monica_plus_features_title",
-    "type": "string",
-    "values": {
-      "text": "Plus 功能"
-    },
-    "arguments": []
-  },
-  {
-    "name": "monica_plus_features_placeholder",
-    "type": "string",
-    "values": {
-      "text": "更多功能敬請期待..."
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_page_title",
-    "type": "string",
-    "values": {
-      "text": "支援作者"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_qr_code_title",
-    "type": "string",
-    "values": {
-      "text": "收款QR 碼"
-    },
-    "arguments": []
-  },
-  {
-    "name": "free_donation_toggle",
-    "type": "string",
-    "values": {
-      "text": "自由打賞"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_kofi_link",
-    "type": "string",
-    "values": {
-      "text": "ko-fi.com/joyinjoester"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_paid_button",
-    "type": "string",
-    "values": {
-      "text": "我已付款，激活 Plus"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_title",
-    "type": "string",
-    "values": {
-      "text": "Monica Plus"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_subtitle_active",
-    "type": "string",
-    "values": {
-      "text": "已激活"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_subtitle_inactive",
-    "type": "string",
-    "values": {
-      "text": "支持開發"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_description",
-    "type": "string",
-    "values": {
-      "text": "求各位股東入資，月收益10塊，買不起token了，要餓死了😭😭😭😭"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_activation_title",
-    "type": "string",
-    "values": {
-      "text": "Plus 狀態"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_status_activated",
-    "type": "string",
-    "values": {
-      "text": "已激活"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_payment_button",
-    "type": "string",
-    "values": {
-      "text": "點按付款"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_features_title",
-    "type": "string",
-    "values": {
-      "text": "Plus 功能"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_unlocked",
-    "type": "string",
-    "values": {
-      "text": "已解鎖"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_locked",
-    "type": "string",
-    "values": {
-      "text": "需要 Plus"
-    },
-    "arguments": []
-  },
-  {
     "name": "cd_back",
     "type": "string",
     "values": {
       "text": "返回"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_thank_you",
-    "type": "string",
-    "values": {
-      "text": "感謝你的支持！"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_payment_links_title",
-    "type": "string",
-    "values": {
-      "text": "支付連結"
     },
     "arguments": []
   },
@@ -45174,22 +44944,6 @@
     "arguments": []
   },
   {
-    "name": "payment_platform_afdian",
-    "type": "string",
-    "values": {
-      "text": "愛發電"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_platform_paypal",
-    "type": "string",
-    "values": {
-      "text": "PayPal"
-    },
-    "arguments": []
-  },
-  {
     "name": "password_field_customization_title",
     "type": "string",
     "values": {
@@ -48249,102 +48003,6 @@
     "arguments": []
   },
   {
-    "name": "plus_feature_premium_themes_title",
-    "type": "string",
-    "values": {
-      "text": "會員專屬主題"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_premium_themes_desc",
-    "type": "string",
-    "values": {
-      "text": "解鎖莫奈等專屬主題配色。"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_notification_validator_title",
-    "type": "string",
-    "values": {
-      "text": "通知欄驗證器"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_notification_validator_desc",
-    "type": "string",
-    "values": {
-      "text": "在通知欄固定顯示 TOTP 驗證碼，隨時查看。"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_validator_vibration_title",
-    "type": "string",
-    "values": {
-      "text": "驗證器震動提醒"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_validator_vibration_desc",
-    "type": "string",
-    "values": {
-      "text": "驗證碼即將刷新時震動提醒，避免錯過窗口。"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_copy_next_code_title",
-    "type": "string",
-    "values": {
-      "text": "智慧複製下一個驗證碼"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_copy_next_code_desc",
-    "type": "string",
-    "values": {
-      "text": "倒計時剩餘不足 5 秒時複製，自動複製下一個驗證碼。"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_bitwarden_sync_title",
-    "type": "string",
-    "values": {
-      "text": "Bitwarden 同步"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_bitwarden_sync_desc",
-    "type": "string",
-    "values": {
-      "text": "連線 Bitwarden，跨裝置同步密碼、卡片等資料。"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_keepass_webdav_title",
-    "type": "string",
-    "values": {
-      "text": "KeePass WebDAV"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_keepass_webdav_desc",
-    "type": "string",
-    "values": {
-      "text": "通過 WebDAV 與 KeePass（.kdbx）同步資料。"
-    },
-    "arguments": []
-  },
-  {
     "name": "page_adjust_custom_title",
     "type": "string",
     "values": {
@@ -50048,22 +49706,6 @@
     "arguments": []
   },
   {
-    "name": "qs_step_monica_plus_title",
-    "type": "string",
-    "values": {
-      "text": "Monica Plus"
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_step_monica_plus_subtitle",
-    "type": "string",
-    "values": {
-      "text": "最後決定是否開啟更多擴展能力"
-    },
-    "arguments": []
-  },
-  {
     "name": "qs_finish_dialog_title",
     "type": "string",
     "values": {
@@ -50643,46 +50285,6 @@
     "arguments": []
   },
   {
-    "name": "qs_plus_activated",
-    "type": "string",
-    "values": {
-      "text": "Monica Plus 已開啟"
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_plus_prompt",
-    "type": "string",
-    "values": {
-      "text": "是否要開啟 Monica Plus？"
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_plus_activated_desc",
-    "type": "string",
-    "values": {
-      "text": "Plus 能力已經可用，完成初始化後就可以繼續使用。"
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_plus_prompt_desc",
-    "type": "string",
-    "values": {
-      "text": "如果你需要 Plus 配色、更多同步與擴展能力，可以現在去開啟；不需要的話直接完成就行。"
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_open_monica_plus",
-    "type": "string",
-    "values": {
-      "text": "開啟 Monica Plus"
-    },
-    "arguments": []
-  },
-  {
     "name": "qs_yes",
     "type": "string",
     "values": {
@@ -50849,14 +50451,6 @@
     ]
   },
   {
-    "name": "attachment_error_quota_exceeded",
-    "type": "string",
-    "values": {
-      "text": "免費帳號每條密碼最多 10 個附件，升級 Plus 解除限制。"
-    },
-    "arguments": []
-  },
-  {
     "name": "attachment_error_premium_required",
     "type": "string",
     "values": {
@@ -50911,14 +50505,6 @@
     "type": "string",
     "values": {
       "text": "檔案過大，目前 KeePass 資料庫無法容納。"
-    },
-    "arguments": []
-  },
-  {
-    "name": "attachment_upgrade_plus_action",
-    "type": "string",
-    "values": {
-      "text": "前往 Monica Plus"
     },
     "arguments": []
   },
@@ -59462,22 +59048,6 @@
     "type": "string",
     "values": {
       "text": "詳情"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_honesty_title",
-    "type": "string",
-    "values": {
-      "text": "支持 Monica Pass"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_honesty_body",
-    "type": "string",
-    "values": {
-      "text": "我一個人利用業餘時間在維護 Monica Pass，它**完全免費**，程式碼也**全部開源**，你可以隨時查看。\n\n你的密碼和資料**由你自己掌控**；是否備份或同步，也由你自己決定。我看不到，也不會拿它們賺錢。\n\n如果它真的幫到了你，歡迎**隨意贊助**支持一下，2 美元只是我隨手寫的一個建議金額，覺得多了就改低一點，多少都可以，我都一樣感謝。\n\n**不贊助也沒關係，免費使用就好**，能有人用它、覺得它好用，對我來說就已經很值得了。"
     },
     "arguments": []
   },

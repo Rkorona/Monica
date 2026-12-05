@@ -54,7 +54,7 @@ class EmbeddedDocumentAssetsInstrumentedTest {
                 fixture.db.secureItemDao().deleteItemById(id)
                 val parent = PasswordEntry(title = "${fixture.prefix}-parent", username = "", password = "", website = "")
                 val parentId = fixture.db.passwordEntryDao().insertPasswordEntry(parent)
-                store.persist(parent.copy(id = parentId), listOf(prepared.snapshot), true)
+                store.persist(parent.copy(id = parentId), listOf(prepared.snapshot))
                 EmbeddedWalletAccess.open(fixture.context, parent.copy(id = parentId), prepared.snapshot).use { access ->
                     prepared.snapshot.assets.forEach { asset ->
                         val output = ByteArrayOutputStream()

@@ -31,7 +31,7 @@ class PaletteStudioTest {
     private fun text(id: Int) = ctx.getString(id)
 
     @Test fun secondTapEditsOnlyThatPresetAndCancelDiscardsTheDraft() {
-        var settings by mutableStateOf(AppSettings(colorScheme = ColorScheme.DEFAULT, isPlusActivated = false))
+        var settings by mutableStateOf(AppSettings(colorScheme = ColorScheme.DEFAULT))
         ui.setContent {
             MonicaTheme { PaletteGallery(settings, { settings = settings.copy(colorScheme = it) },
                 { p, v -> settings = settings.copy(paletteAdjustments = settings.paletteAdjustments + (p to v)) }, {}, {}) }

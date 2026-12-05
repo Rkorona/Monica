@@ -105,7 +105,6 @@ class TaiwanLocaleInstrumentedTest {
         val tokens = localized.getString(R.string.keepass_native_auto_type_tokens_hint)
         listOf("{USERNAME}", "{TAB}", "{PASSWORD}", "{ENTER}").forEach { assertTrue(tokens, tokens.contains(it)) }
         assertEquals("通行金鑰", localized.getString(R.string.passkey))
-        assertEquals("支持 Monica Pass", localized.getString(R.string.plus_honesty_title))
     }
 
     @Test fun recoveryWarningsKeepTheirScopeAndDataRetentionConditions() {
@@ -123,7 +122,7 @@ class TaiwanLocaleInstrumentedTest {
         val localized = context.localized("zh-Hant-TW")
         val contract = JSONArray(instrumentation.context.assets.open("taiwan-resource-contract.json")
             .bufferedReader().use { it.readText() })
-        assertTrue("Complete current resource contract", contract.length() > 7_300)
+        assertTrue("Complete current resource contract", contract.length() > 7_200)
         repeat(contract.length()) { index ->
             val entry = contract.getJSONObject(index)
             val name = entry.getString("name")

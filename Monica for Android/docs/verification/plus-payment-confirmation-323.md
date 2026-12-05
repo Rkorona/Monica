@@ -1,5 +1,7 @@
 # Monica Plus payment confirmation — 1.0.323
 
+> Status: this page was removed in the unreleased 1.0.334; this document is kept as history.
+
 Verified on 2026-10-30 in the ordinary and canonical F-Droid workspaces.
 
 ## Behavior

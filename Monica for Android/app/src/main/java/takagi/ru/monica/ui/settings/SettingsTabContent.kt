@@ -26,7 +26,6 @@ internal fun SettingsTabContent(
     onNavigateToDeveloperSettings: () -> Unit,
     onNavigateToPermissionManagement: () -> Unit,
     onNavigateToOpenSourceLicenses: () -> Unit = {},
-    onNavigateToMonicaPlus: () -> Unit,
     onNavigateToExtensions: () -> Unit,
     onNavigateToPageCustomization: () -> Unit,
     onClearAllData: (Boolean, Boolean, Boolean, Boolean, Boolean, Boolean) -> Unit
@@ -47,7 +46,6 @@ internal fun SettingsTabContent(
             onNavigateToDeveloperSettings = onNavigateToDeveloperSettings,
             onNavigateToPermissionManagement = onNavigateToPermissionManagement,
             onNavigateToOpenSourceLicenses = onNavigateToOpenSourceLicenses,
-            onNavigateToMonicaPlus = onNavigateToMonicaPlus,
             onNavigateToExtensions = onNavigateToExtensions,
             onNavigateToPageCustomization = onNavigateToPageCustomization,
             onClearAllData = onClearAllData,

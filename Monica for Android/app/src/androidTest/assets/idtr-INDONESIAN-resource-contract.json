@@ -4721,36 +4721,6 @@
     ]
   },
   {
-    "name": "exchange_skip_extension",
-    "type": "string",
-    "values": {
-      "text": "%d × Kunci sandi memiliki ekstensi yang tidak diketahui atau tidak valid"
-    },
-    "arguments": [
-      "integer"
-    ]
-  },
-  {
-    "name": "exchange_skip_prf",
-    "type": "string",
-    "values": {
-      "text": "%d × Kunci sandi memerlukan ekstensi enkripsi yang tidak didukung (PRF / hmac-secret)"
-    },
-    "arguments": [
-      "integer"
-    ]
-  },
-  {
-    "name": "exchange_skip_blob",
-    "type": "string",
-    "values": {
-      "text": "%d × Kunci Sandi berisi data tambahan yang tidak didukung (credBlob / largeBlob)"
-    },
-    "arguments": [
-      "integer"
-    ]
-  },
-  {
     "name": "exchange_skip_payment",
     "type": "string",
     "values": {
@@ -18113,22 +18083,6 @@
     "type": "string",
     "values": {
       "text": "Gunakan karya seni"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_unlock_confirmation",
-    "type": "string",
-    "values": {
-      "text": "Saya telah melakukan pembayaran dengan itikad baik. Konfirmasikan pembukaan kunci Monica Plus."
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_unlock_confirm_button",
-    "type": "string",
-    "values": {
-      "text": "Konfirmasi buka kunci"
     },
     "arguments": []
   },
@@ -38771,14 +38725,6 @@
     "arguments": []
   },
   {
-    "name": "sync_backup_plus_hint",
-    "type": "string",
-    "values": {
-      "text": "Tingkatkan ke Monica Plus untuk membuka lebih banyak fitur sinkronisasi cloud"
-    },
-    "arguments": []
-  },
-  {
     "name": "database_folder_management_title",
     "type": "string",
     "values": {
@@ -39792,186 +39738,10 @@
     "arguments": []
   },
   {
-    "name": "monica_plus_title",
-    "type": "string",
-    "values": {
-      "text": "Monica Plus"
-    },
-    "arguments": []
-  },
-  {
-    "name": "monica_plus_card_desc",
-    "type": "string",
-    "values": {
-      "text": "Dengan Monica Pass, Anda dapat mengaktifkan Monica Plus secara gratis — cukup ketuk tombol aktifkan. Jika bisa, mohon dukung pengembangan Monica."
-    },
-    "arguments": []
-  },
-  {
-    "name": "click_to_pay",
-    "type": "string",
-    "values": {
-      "text": "Bayar sekarang"
-    },
-    "arguments": []
-  },
-  {
-    "name": "monica_plus_features_title",
-    "type": "string",
-    "values": {
-      "text": "Ditambah fitur"
-    },
-    "arguments": []
-  },
-  {
-    "name": "monica_plus_features_placeholder",
-    "type": "string",
-    "values": {
-      "text": "Lebih banyak fitur segera hadir..."
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_page_title",
-    "type": "string",
-    "values": {
-      "text": "Dukung penulisnya"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_qr_code_title",
-    "type": "string",
-    "values": {
-      "text": "Kode pembayaran QR"
-    },
-    "arguments": []
-  },
-  {
-    "name": "free_donation_toggle",
-    "type": "string",
-    "values": {
-      "text": "Jumlah khusus"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_kofi_link",
-    "type": "string",
-    "values": {
-      "text": "ko-fi.com/joyinjoester"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_paid_button",
-    "type": "string",
-    "values": {
-      "text": "Saya sudah membayar — aktifkan Plus"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_title",
-    "type": "string",
-    "values": {
-      "text": "Monica Plus"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_subtitle_active",
-    "type": "string",
-    "values": {
-      "text": "Diaktifkan"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_subtitle_inactive",
-    "type": "string",
-    "values": {
-      "text": "Mendukung pengembangan"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_description",
-    "type": "string",
-    "values": {
-      "text": "Dengan Monica Pass, Anda dapat mengaktifkan Monica Plus secara gratis — cukup ketuk tombol aktifkan. Jika bisa, mohon dukung pengembangan Monica."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_activation_title",
-    "type": "string",
-    "values": {
-      "text": "Status tambahan"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_status_activated",
-    "type": "string",
-    "values": {
-      "text": "Diaktifkan"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_payment_button",
-    "type": "string",
-    "values": {
-      "text": "Bayar sekarang"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_features_title",
-    "type": "string",
-    "values": {
-      "text": "Ditambah fitur"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_unlocked",
-    "type": "string",
-    "values": {
-      "text": "Tidak terkunci"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_locked",
-    "type": "string",
-    "values": {
-      "text": "Membutuhkan Ditambah"
-    },
-    "arguments": []
-  },
-  {
     "name": "cd_back",
     "type": "string",
     "values": {
       "text": "Kembali"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_thank_you",
-    "type": "string",
-    "values": {
-      "text": "Terima kasih atas dukungan Anda!"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_payment_links_title",
-    "type": "string",
-    "values": {
-      "text": "Tautan pembayaran"
     },
     "arguments": []
   },
@@ -45174,22 +44944,6 @@
     "arguments": []
   },
   {
-    "name": "payment_platform_afdian",
-    "type": "string",
-    "values": {
-      "text": "Afdian"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_platform_paypal",
-    "type": "string",
-    "values": {
-      "text": "PayPal"
-    },
-    "arguments": []
-  },
-  {
     "name": "password_field_customization_title",
     "type": "string",
     "values": {
@@ -48249,102 +48003,6 @@
     "arguments": []
   },
   {
-    "name": "plus_feature_premium_themes_title",
-    "type": "string",
-    "values": {
-      "text": "Tema premium"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_premium_themes_desc",
-    "type": "string",
-    "values": {
-      "text": "Buka palet tema eksklusif seperti Monet."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_notification_validator_title",
-    "type": "string",
-    "values": {
-      "text": "Pengautentikasi notifikasi"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_notification_validator_desc",
-    "type": "string",
-    "values": {
-      "text": "Sematkan kode TOTP di bayangan notifikasi untuk akses cepat."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_validator_vibration_title",
-    "type": "string",
-    "values": {
-      "text": "Getaran autentikator"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_validator_vibration_desc",
-    "type": "string",
-    "values": {
-      "text": "Bergetar sebelum kode disegarkan agar Anda tidak melewatkan jendela masukan."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_copy_next_code_title",
-    "type": "string",
-    "values": {
-      "text": "Salinan kode berikutnya yang cerdas"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_copy_next_code_desc",
-    "type": "string",
-    "values": {
-      "text": "Jika waktu tersisa kurang dari 5 detik, salinan akan secara otomatis mengambil kode TOTP berikutnya."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_bitwarden_sync_title",
-    "type": "string",
-    "values": {
-      "text": "Sinkronisasi Bitwarden"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_bitwarden_sync_desc",
-    "type": "string",
-    "values": {
-      "text": "Hubungkan Bitwarden untuk menyinkronkan kata sandi, kartu, dan data lainnya di seluruh perangkat."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_keepass_webdav_title",
-    "type": "string",
-    "values": {
-      "text": "KeePass WebDAV"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_keepass_webdav_desc",
-    "type": "string",
-    "values": {
-      "text": "Sinkronkan data KeePass (.kdbx) melalui WebDAV."
-    },
-    "arguments": []
-  },
-  {
     "name": "page_adjust_custom_title",
     "type": "string",
     "values": {
@@ -50048,22 +49706,6 @@
     "arguments": []
   },
   {
-    "name": "qs_step_monica_plus_title",
-    "type": "string",
-    "values": {
-      "text": "Monica Plus"
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_step_monica_plus_subtitle",
-    "type": "string",
-    "values": {
-      "text": "Terakhir putuskan apakah akan mengaktifkan lebih banyak ekstensi"
-    },
-    "arguments": []
-  },
-  {
     "name": "qs_finish_dialog_title",
     "type": "string",
     "values": {
@@ -50643,46 +50285,6 @@
     "arguments": []
   },
   {
-    "name": "qs_plus_activated",
-    "type": "string",
-    "values": {
-      "text": "Monica Plus diaktifkan"
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_plus_prompt",
-    "type": "string",
-    "values": {
-      "text": "Ingin mengaktifkan Monica Plus?"
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_plus_activated_desc",
-    "type": "string",
-    "values": {
-      "text": "Fitur plus kini tersedia, Anda dapat terus menggunakannya setelah inisialisasi."
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_plus_prompt_desc",
-    "type": "string",
-    "values": {
-      "text": "Butuh tema, sinkronisasi, atau ekstensi Plus? Aktifkan sekarang, atau selesaikan saja."
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_open_monica_plus",
-    "type": "string",
-    "values": {
-      "text": "Buka Monica Plus"
-    },
-    "arguments": []
-  },
-  {
     "name": "qs_yes",
     "type": "string",
     "values": {
@@ -50849,14 +50451,6 @@
     ]
   },
   {
-    "name": "attachment_error_quota_exceeded",
-    "type": "string",
-    "values": {
-      "text": "Akun gratis dapat melampirkan hingga 10 file per kata sandi. Tingkatkan ke Plus untuk menghapus batas ini."
-    },
-    "arguments": []
-  },
-  {
     "name": "attachment_error_premium_required",
     "type": "string",
     "values": {
@@ -50911,14 +50505,6 @@
     "type": "string",
     "values": {
       "text": "File terlalu besar untuk database KeePass ini."
-    },
-    "arguments": []
-  },
-  {
-    "name": "attachment_upgrade_plus_action",
-    "type": "string",
-    "values": {
-      "text": "Buka Monica Plus"
     },
     "arguments": []
   },
@@ -59462,22 +59048,6 @@
     "type": "string",
     "values": {
       "text": "Detailnya"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_honesty_title",
-    "type": "string",
-    "values": {
-      "text": "Mendukung Monica Pass"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_honesty_body",
-    "type": "string",
-    "values": {
-      "text": "Saya memelihara Monica Pass sendiri di waktu luang. Ini adalah **benar-benar gratis** dan kodenya adalah **sumber terbuka sepenuhnya**, sehingga Anda dapat melihatnya kapan saja.\n\n**Anda mengontrol kata sandi dan data Anda**, termasuk apakah akan mencadangkan atau menyinkronkannya mereka. Saya tidak dapat melihatnya, dan saya tidak akan menghasilkan uang darinya.\n\nJika ini membantu Anda, **donasi dalam jumlah berapa pun** dipersilakan. US$2 hanyalah jumlah yang disarankan yang saya pilih; jangan ragu untuk menurunkannya. Saya menghargai setiap kontribusi.\n\n**Tidak diperlukan donasi; nikmati saja penggunaannya secara gratis.** Mengetahui bahwa orang-orang menggunakannya dan menganggapnya bermanfaat sudah menjadikannya bermanfaat bagi saya."
     },
     "arguments": []
   },

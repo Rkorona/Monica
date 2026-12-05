@@ -138,8 +138,6 @@ import takagi.ru.monica.ui.screens.SecurityQuestionsSetupScreen
 import takagi.ru.monica.ui.screens.SecurityQuestionsVerificationScreen
 import takagi.ru.monica.ui.screens.SettingsScreen
 import takagi.ru.monica.ui.screens.PermissionManagementScreen
-import takagi.ru.monica.ui.screens.MonicaPlusScreen
-import takagi.ru.monica.ui.screens.PaymentScreen
 import takagi.ru.monica.ui.screens.SupportAuthorScreen
 import takagi.ru.monica.ui.screens.OneDriveBackupScreen
 import takagi.ru.monica.ui.screens.WebDavBackupScreen
@@ -179,27 +177,6 @@ import takagi.ru.monica.util.FileOperationHelper
 import takagi.ru.monica.util.PhotoPickerHelper
 import takagi.ru.monica.utils.SettingsManager
 import takagi.ru.monica.utils.AutoBackupManager
-
-private val PLUS_ONLY_COLOR_SCHEMES = setOf(
-    ColorScheme.WATER_LILIES,
-    ColorScheme.IMPRESSION_SUNRISE,
-    ColorScheme.JAPANESE_BRIDGE,
-    ColorScheme.HAYSTACKS,
-    ColorScheme.ROUEN_CATHEDRAL,
-    ColorScheme.PARLIAMENT_FOG,
-    ColorScheme.CATPPUCCIN_LATTE,
-    ColorScheme.CATPPUCCIN_FRAPPE,
-    ColorScheme.CATPPUCCIN_MACCHIATO,
-    ColorScheme.CATPPUCCIN_MOCHA,
-)
-
-private fun effectiveColorSchemeForPlusAccess(settings: AppSettings): ColorScheme {
-    return if (!settings.isPlusActivated && settings.colorScheme in PLUS_ONLY_COLOR_SCHEMES) {
-        ColorScheme.DEFAULT
-    } else {
-        settings.colorScheme
-    }
-}
 
 private data class PendingAddStorageDefaults(
     val categoryId: Long? = null,
@@ -894,7 +871,7 @@ fun MonicaApp(
             darkTheme = darkTheme,
             animateThemeChanges = appearanceReady && !settings.reduceAnimations,
             oledPureBlackEnabled = settings.oledPureBlackEnabled,
-            colorScheme = effectiveColorSchemeForPlusAccess(settings),
+            colorScheme = settings.colorScheme,
             customPrimaryColor = settings.customPrimaryColor,
             customSecondaryColor = settings.customSecondaryColor,
             customTertiaryColor = settings.customTertiaryColor,
@@ -1620,9 +1597,6 @@ fun MonicaContent(
                 onNavigateToOpenSourceLicenses = { navController.navigate(Screen.OpenSourceLicenses.route) },
                 onNavigateToPermissionManagement = {
                     navController.navigate(Screen.PermissionManagement.route)
-                },
-                onNavigateToMonicaPlus = {
-                    android.util.Log.d("MainActivity", "Navigating to Monica Plus"); navController.navigate(Screen.MonicaPlus.route)
                 },
                 onNavigateToExtensions = {
                     navController.navigate(Screen.Extensions.route)
@@ -3184,9 +3158,6 @@ fun MonicaContent(
                 onNavigateToPermissionManagement = {
                     navController.navigate(Screen.PermissionManagement.route)
                 },
-                onNavigateToMonicaPlus = {
-                    android.util.Log.d("MainActivity", "Navigating to Monica Plus"); navController.navigate(Screen.MonicaPlus.route)
-                },
                 onNavigateToExtensions = {
                     navController.navigate(Screen.Extensions.route)
                 },
@@ -3841,9 +3812,6 @@ fun MonicaContent(
                         launchSingleTop = true
                     }
                 },
-                onOpenMonicaPlus = {
-                    navController.navigate(Screen.MonicaPlus.route)
-                }
             )
         }
 
@@ -3899,13 +3867,9 @@ fun MonicaContent(
                 onNavigateBack = {
                     navController.popBackStack()
                 },
-                onNavigateToMonicaPlus = {
-                    navController.navigate(Screen.MonicaPlus.route)
-                },
                 onNavigateToQuickSetup = {
                     navController.navigate(Screen.QuickSetup.route)
                 },
-                isPlusActivated = settings.isPlusActivated,
                 hapticFeedbackEnabled = settings.hapticFeedbackEnabled,
                 hapticFeedbackStrength = settings.hapticFeedbackStrength,
                 onHapticStrengthChange = settingsViewModel::updateHapticFeedbackStrength,
@@ -4147,7 +4111,6 @@ fun MonicaContent(
                     navController.navigate(Screen.BitwardenSettings.route)
                 },
                 onNavigateToLanSync = { navController.navigate(Screen.LanSync.route) },
-                isPlusActivated = settingsViewModel.settings.collectAsState().value.isPlusActivated
             )
             }
         }
@@ -4303,50 +4266,6 @@ fun MonicaContent(
             }
         }
 
-        composable(
-            route = Screen.MonicaPlus.route,
-            enterTransition = { easyNotesScreenEnter() },
-            exitTransition = { easyNotesScreenExit() },
-            popEnterTransition = { easyNotesScreenEnter() },
-            popExitTransition = { easyNotesScreenExit() }
-        ) {
-            val settings by settingsViewModel.settings.collectAsState()
-            androidx.compose.runtime.CompositionLocalProvider(
-                takagi.ru.monica.ui.LocalAnimatedVisibilityScope provides this
-            ) {
-            MonicaPlusScreen(
-                isPlusActivated = settings.isPlusActivated,
-                onNavigateBack = {
-                    navController.popBackStack()
-                },
-                onNavigateToPayment = {
-                    navController.navigate(Screen.Payment.route)
-                },
-                onDeactivatePlus = {
-                    settingsViewModel.updatePlusActivated(false)
-                }
-            )
-        }
-        }
-
-        composable(
-            route = Screen.Payment.route,
-            enterTransition = { easyNotesScreenEnter() },
-            exitTransition = { easyNotesScreenExit() },
-            popEnterTransition = { easyNotesScreenEnter() },
-            popExitTransition = { easyNotesScreenExit() }
-        ) {
-
-            PaymentScreen(
-                onNavigateBack = {
-                    navController.popBackStack()
-                },
-                onActivatePlus = {
-                    settingsViewModel.updatePlusActivated(true)
-                }
-            )
-        }
-        
         // Bitwarden 登录页面
         composable(
             route = Screen.BitwardenLogin.route,

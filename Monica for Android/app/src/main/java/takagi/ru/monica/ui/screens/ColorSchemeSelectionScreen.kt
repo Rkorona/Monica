@@ -66,12 +66,10 @@ internal fun PaletteGallery(
         ThemeMode.DARK -> true
         ThemeMode.LIGHT -> false
     }
-    val groups = remember(settings.isPlusActivated) { buildList {
+    val groups = remember { buildList {
         add(R.string.palette_classic to classic)
-        if (settings.isPlusActivated) {
-            add(R.string.palette_monet to MonetPalette.entries.map { it.preset })
-            add(R.string.palette_catppuccin to catppuccin)
-        }
+        add(R.string.palette_monet to MonetPalette.entries.map { it.preset })
+        add(R.string.palette_catppuccin to catppuccin)
         add(R.string.color_scheme_custom to listOf(Preset.CUSTOM))
     } }
     val active = settings.colorScheme.takeIf { key -> groups.any { key in it.second } } ?: Preset.DEFAULT

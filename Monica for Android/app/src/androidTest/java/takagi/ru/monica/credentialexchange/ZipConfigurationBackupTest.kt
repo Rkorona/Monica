@@ -72,7 +72,6 @@ class ZipConfigurationBackupTest {
                     assertTrue(names.all { it == "database_export.json" || it.startsWith("monica_config/") })
                     val appSettings = zip.getInputStream(zip.getEntry("monica_config/page_adjustment_settings.json"))
                         .bufferedReader().use { it.readText() }
-                    assertFalse(appSettings.contains("isPlusActivated"))
                     assertFalse(appSettings.contains("masterPassword"))
                     val questions = zip.getInputStream(zip.getEntry("monica_config/security_questions.json"))
                         .bufferedReader().use { it.readText() }

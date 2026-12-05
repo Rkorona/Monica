@@ -106,7 +106,6 @@ internal object AttachmentLogger {
 
     private fun resolveErrorKind(error: Throwable): String = when (error) {
         is AttachmentError.TooLarge -> "too_large"
-        AttachmentError.QuotaExceeded -> "quota_exceeded"
         AttachmentError.PremiumRequired -> "premium_required"
         AttachmentError.Offline -> "offline"
         is AttachmentError.NetworkError -> "network_error"

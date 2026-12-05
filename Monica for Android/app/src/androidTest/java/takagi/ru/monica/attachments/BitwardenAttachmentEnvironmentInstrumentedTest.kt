@@ -196,7 +196,7 @@ class BitwardenAttachmentEnvironmentInstrumentedTest {
         val owner = insertOwner()
         val local = facade.addInlineAttachment(AttachmentFacade.InlineUploadRequest(
             AttachmentOwner.password(owner), AttachmentSource.LOCAL,
-            "synthetic.txt", "text/plain", plain, isPlusActivated = true
+            "synthetic.txt", "text/plain", plain
         ))
         enqueueUpload()
         val bw = facadeContext { action ->

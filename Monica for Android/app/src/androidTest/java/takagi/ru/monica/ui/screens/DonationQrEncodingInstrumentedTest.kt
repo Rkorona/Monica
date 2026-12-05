@@ -23,13 +23,6 @@ class DonationQrEncodingInstrumentedTest {
         ))
     }
 
-    @Test fun freeDonationImageRetainsBothOriginalQrPayloadsAtOriginalAndPreviewSizes() {
-        verify(R.drawable.support_author_qr_free, 2516, 1280, setOf(
-            "8a0bd73aa96dd8808291ca7f51cf39fd4fa19332c49197380bd2b2a33e389411",
-            "e8b473bf12fb8a501e2a2ceebae2f31a7178e5c3dea97f5dfc554c01c3b17422",
-        ))
-    }
-
     private fun verify(resource: Int, width: Int, height: Int, expected: Set<String>) {
         val resources = InstrumentationRegistry.getInstrumentation().targetContext.resources
         val original = BitmapFactory.decodeResource(resources, resource,

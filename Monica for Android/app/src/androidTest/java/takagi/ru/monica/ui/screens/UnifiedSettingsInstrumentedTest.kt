@@ -71,7 +71,6 @@ class UnifiedSettingsInstrumentedTest {
                 onNavigateToOneDrive = { events += "onedrive" },
                 onNavigateToExportData = { events += "export" },
                 onNavigateToImportData = { events += "import" },
-                isPlusActivated = true,
             )
         }
         compose.onNodeWithText("去重引擎").assertDoesNotExist()
@@ -118,7 +117,7 @@ class UnifiedSettingsInstrumentedTest {
         var toggles = 0
         var clipboard by mutableIntStateOf(0)
         show {
-            ExtensionsScreen({}, isPlusActivated = true, smartDeduplicationEnabled = dedup,
+            ExtensionsScreen({}, smartDeduplicationEnabled = dedup,
                 onSmartDeduplicationEnabledChange = { dedup = it; toggles++ },
                 clipboardAutoClearSeconds = clipboard, onClipboardAutoClearSecondsChange = { clipboard = it })
         }

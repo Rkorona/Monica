@@ -56,7 +56,7 @@ class BitwardenImportAttachmentQueue(private val context: Context) {
         BitwardenAttachmentMutationGate.withLock(context, action)
 
     /** New editor files are durable before the UI acknowledges saving them, even without a cipher. */
-    suspend fun stagePasswordAttachment(vaultId: Long, passwordId: Long, uri: Uri, isPlusActivated: Boolean) =
+    suspend fun stagePasswordAttachment(vaultId: Long, passwordId: Long, uri: Uri) =
         BitwardenAttachmentMutationGate.withLock(context) {
         val repository = BitwardenRepository.getInstance(context)
         val generation = repository.getVaultSessionGeneration(vaultId)
@@ -74,7 +74,7 @@ class BitwardenImportAttachmentQueue(private val context: Context) {
         requireCurrent()
         val attachment = facade.addAttachment(AttachmentFacade.UploadRequest(
             owner = AttachmentOwner.password(passwordId), source = AttachmentSource.LOCAL,
-            uri = uri, isPlusActivated = isPlusActivated
+            uri = uri
         ))
         // The user already requested this LOCAL write. Locking now must preserve its encrypted
         // source and intent; no credentials/network/publication are enabled by an ID-only queue.

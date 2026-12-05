@@ -37,9 +37,7 @@ import takagi.ru.monica.data.SecureItem
 @Composable
 fun ExtensionsScreen(
     onNavigateBack: () -> Unit,
-    onNavigateToMonicaPlus: () -> Unit = {},
     onNavigateToQuickSetup: () -> Unit = {},
-    isPlusActivated: Boolean = false,
     hapticFeedbackEnabled: Boolean = true,
     hapticFeedbackStrength: Int = 1,
     onHapticStrengthChange: (Int) -> Unit = {},
@@ -201,13 +199,6 @@ fun ExtensionsScreen(
                 .padding(padding)
                 .verticalScroll(scrollState)
         ) {
-            if (isPlusActivated) {
-                takagi.ru.monica.ui.components.MonicaPlusCard(
-                    isPlusActivated = true,
-                    onClick = onNavigateToMonicaPlus
-                )
-            }
-
             ExtensionSection(title = stringResource(R.string.quick_init_section_title)) {
                 ExtensionClickableItem(
                     icon = Icons.Default.SettingsSuggest,
@@ -280,26 +271,22 @@ fun ExtensionsScreen(
                 )
             }
 
-            // 验证器设置（需要 Plus）
-            if (isPlusActivated) {
-                Spacer(modifier = Modifier.height(8.dp))
-                ExtensionSection(title = stringResource(R.string.extensions_totp_settings)) {
-                    ExtensionSwitchItem(
-                        icon = Icons.Default.Vibration,
-                        setting = Setting.VALIDATOR_VIBRATION,
-                        checked = validatorVibrationEnabled,
-                        enabled = hapticFeedbackEnabled,
-                        onCheckedChange = onValidatorVibrationChange
-                    )
+            Spacer(modifier = Modifier.height(8.dp))
+            ExtensionSection(title = stringResource(R.string.extensions_totp_settings)) {
+                ExtensionSwitchItem(
+                    icon = Icons.Default.Vibration,
+                    setting = Setting.VALIDATOR_VIBRATION,
+                    checked = validatorVibrationEnabled,
+                    enabled = hapticFeedbackEnabled,
+                    onCheckedChange = onValidatorVibrationChange
+                )
 
-                    ExtensionSwitchItem(
-                        icon = Icons.Default.Update,
-                        setting = Setting.COPY_NEXT_CODE_WHEN_EXPIRING,
-                        checked = copyNextCodeWhenExpiring,
-                        onCheckedChange = onCopyNextCodeWhenExpiringChange
-                    )
-                }
-                
+                ExtensionSwitchItem(
+                    icon = Icons.Default.Update,
+                    setting = Setting.COPY_NEXT_CODE_WHEN_EXPIRING,
+                    checked = copyNextCodeWhenExpiring,
+                    onCheckedChange = onCopyNextCodeWhenExpiringChange
+                )
             }
             
             // 更多功能即将推出提示

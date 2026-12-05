@@ -130,7 +130,7 @@ class SettingsSearchInstrumentedTest {
                                 MasterPasswordLockingSettingsScreen(model, { nav.popBackStack() }, {}, {})
                             }
                             composable(Screen.BottomNavSettings.route) { BottomNavSettingsScreen(model, { nav.popBackStack() }) }
-                            composable(Screen.Extensions.route) { ExtensionsScreen(onNavigateBack = { nav.popBackStack() }, isPlusActivated = plus) }
+                            composable(Screen.Extensions.route) { ExtensionsScreen(onNavigateBack = { nav.popBackStack() }) }
                             composable(Screen.FolderBackup.route) { FolderBackupScreen({ nav.popBackStack() },
                                 takagi.ru.monica.repository.PasswordRepository(takagi.ru.monica.data.PasswordDatabase.getDatabase(androidx.compose.ui.platform.LocalContext.current).passwordEntryDao()),
                                 takagi.ru.monica.repository.SecureItemRepository(takagi.ru.monica.data.PasswordDatabase.getDatabase(androidx.compose.ui.platform.LocalContext.current).secureItemDao())) }
@@ -197,9 +197,9 @@ class SettingsSearchInstrumentedTest {
                 override fun getFilesDir(): File = error("Search must not read stored user data")
                 override fun getDatabasePath(name: String): File = error("Search must not read databases: $name")
             }
-            for (plus in listOf(false, true)) {
-                val entries = settingsSearchEntries(resourcesOnly, plus)
-                val definitions = Setting.entries.filter { !it.legacyOnly && (!it.plusOnly || plus) }
+            run {
+                val entries = settingsSearchEntries(resourcesOnly)
+                val definitions = Setting.entries.filter { !it.legacyOnly }
                 assertEquals("$tag: every UI definition must be indexed", definitions.size, entries.size)
                 assertEquals(entries.size, entries.distinctBy { it.id }.size)
                 for (setting in definitions) {
@@ -447,12 +447,11 @@ class SettingsSearchInstrumentedTest {
     @Test fun localizedCatalogContainsUniqueConcreteItemsAndEmptySearchHasNoControls() {
         val zh = context.createConfigurationContext(Configuration(context.resources.configuration).apply { setLocale(Locale.SIMPLIFIED_CHINESE) })
         val entries = settingsSearchEntries(zh)
-        val plusEntries = settingsSearchEntries(zh, isPlusActivated = true)
-        val plusOnlyIds = setOf("validator_vibration", "copy_next_code_when_expiring")
-        val baseIds = entries.map { it.id }.toSet()
-        assertTrue(baseIds.intersect(plusOnlyIds).isEmpty())
-        assertEquals(baseIds + plusOnlyIds, plusEntries.map { it.id }.toSet())
-        listOf(entries, plusEntries).forEach { catalog ->
+        listOf("validator_vibration", "copy_next_code_when_expiring").forEach { id ->
+            assertTrue("$id must be indexed for every user", entries.any { it.id == id })
+        }
+        assertEquals(entries.size, entries.distinctBy { it.id }.size)
+        listOf(entries).forEach { catalog ->
             assertEquals(catalog.size, catalog.distinctBy { it.id }.size)
             assertTrue(catalog.none { it.id.startsWith("dedup_") || it.route == "dedup_engine" })
             assertEquals(Screen.Extensions.route, catalog.single { it.id == "smart_deduplication" }.route)
@@ -518,7 +517,7 @@ class SettingsSearchInstrumentedTest {
         val zh = context.createConfigurationContext(Configuration(context.resources.configuration).apply { setLocale(Locale.SIMPLIFIED_CHINESE) })
         show(plus = true)
         val failures = mutableListOf<String>()
-        val entries = settingsSearchEntries(zh, isPlusActivated = true).filter { it.focusTitleRes != 0 }
+        val entries = settingsSearchEntries(zh).filter { it.focusTitleRes != 0 }
         for (entry in entries) {
             compose.runOnIdle { searchNavigation.open(entry) }
             try {

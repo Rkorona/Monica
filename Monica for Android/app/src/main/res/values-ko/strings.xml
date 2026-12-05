@@ -2539,7 +2539,6 @@
     <string name="sync_backup_description">데이터베이스, 폴더 및 백업 관리</string>
     <string name="sync_backup_local">로컬 백업</string>
     <string name="sync_backup_cloud">클라우드 동기화</string>
-    <string name="sync_backup_plus_hint">Monica Plus로 업그레이드하여 더 많은 클라우드 동기화 기능 잠금 해제</string>
 
     <string name="database_folder_management_title">데이터베이스 폴더 관리</string>
     <string name="folder_management_title">폴더 관리</string>
@@ -2671,31 +2670,9 @@
     <string name="error_opening_link">링크 열기 오류</string>
 
     <!-- Monica Plus -->
-    <string name="monica_plus_title">Monica Plus</string>
-    <string name="monica_plus_card_desc">Monica Pass를 사용하면 Monica Plus를 무료로 활성화할 수 있습니다. 활성화 버튼을 탭하기만 하면 됩니다. 가능하다면 Monica\'의 개발을 지원해주세요.</string>
-    <string name="click_to_pay">지금 결제</string>
-    <string name="monica_plus_features_title">추가 기능</string>
-    <string name="monica_plus_features_placeholder">더 많은 기능 출시 예정...</string>
-    <string name="payment_page_title">작성자 지원</string>
-    <string name="payment_qr_code_title">결제 QR 코드</string>
-    <string name="free_donation_toggle">맞춤 금액</string>
-    <string name="payment_kofi_link">ko-fi.com/joyinjoester</string>
-    <string name="payment_paid_button">I\'ve 유료 — Plus 활성화</string>
 
     <!-- Saison Plus Copy -->
-    <string name="plus_title">Monica Plus</string>
-    <string name="plus_subtitle_active">활성화됨</string>
-    <string name="plus_subtitle_inactive">개발 지원</string>
-    <string name="plus_description">Monica Pass를 사용하면 Monica Plus를 무료로 활성화할 수 있습니다. 활성화 버튼을 탭하기만 하면 됩니다. 가능하다면 Monica\'의 개발을 지원해주세요.</string>
-    <string name="plus_activation_title">플러스 상태</string>
-    <string name="plus_status_activated">활성화됨</string>
-    <string name="plus_payment_button">지금 결제</string>
-    <string name="plus_features_title">Plus 기능</string>
-    <string name="plus_feature_unlocked">잠금 해제됨</string>
-    <string name="plus_feature_locked">Plus 필요</string>
     <string name="cd_back">뒤로</string>
-    <string name="plus_thank_you">지원해 주셔서 감사합니다!</string>
-    <string name="plus_payment_links_title">결제 링크</string>
 
     <!-- TOTP Association -->
     <string name="association_options">연결 옵션</string>
@@ -3335,8 +3312,6 @@
     <string name="extensions_password_field_customization_title">비밀번호 필드 사용자 정의 추가</string>
     <string name="extensions_password_field_customization_desc">표시되는 필드 카드 사용자 정의</string>
     <string name="target_account">대상 계정</string>
-    <string name="payment_platform_afdian">아프디안</string>
-    <string name="payment_platform_paypal">PayPal</string>
     <string name="password_field_customization_title">비밀번호 필드 맞춤설정 추가</string>
     <string name="password_field_customization_notice">비활성화된 필드는 추가하거나 편집할 때 숨겨집니다. 기존 데이터가 있는 \n\nField는 계속 표시됩니다.</string>
     <string name="password_field_customization_system_fields">시스템 필드</string>
@@ -3699,18 +3674,6 @@
     <string name="local_keepass_select_key_file">키 파일 선택</string>
     <string name="local_keepass_no_key_file_selected">키 파일이 선택되지 않음</string>
     <string name="local_keepass_key_file_selected">키 파일이 선택됨</string>
-    <string name="plus_feature_premium_themes_title">프리미엄 테마</string>
-    <string name="plus_feature_premium_themes_desc">Monet과 같은 독점 테마 팔레트를 잠금 해제하세요.</string>
-    <string name="plus_feature_notification_validator_title">알림 인증기</string>
-    <string name="plus_feature_notification_validator_desc">빠르게 확인할 수 있도록 알림 창에 TOTP 코드를 고정합니다.</string>
-    <string name="plus_feature_validator_vibration_title">인증기 진동</string>
-    <string name="plus_feature_validator_vibration_desc">입력 창을 놓치지 않도록 코드를 새로 고치기 전에 진동하세요.</string>
-    <string name="plus_feature_copy_next_code_title">스마트한 다음 코드 복사</string>
-    <string name="plus_feature_copy_next_code_desc">5초 미만 남은 경우 복사가 자동으로 다음 TOTP 코드를 가져옵니다.</string>
-    <string name="plus_feature_bitwarden_sync_title">Bitwarden 동기화</string>
-    <string name="plus_feature_bitwarden_sync_desc">Bitwarden를 연결하여 여러 기기에서 비밀번호, 카드 및 기타 데이터를 동기화하세요.</string>
-    <string name="plus_feature_keepass_webdav_title">KeePass WebDAV</string>
-    <string name="plus_feature_keepass_webdav_desc">WebDAV를 통해 KeePass(.kdbx) 데이터를 동기화합니다.</string>
     <string name="page_adjust_custom_title">페이지 조정 사용자 정의</string>
     <string name="page_adjust_custom_subtitle">페이지 레이아웃 및 표시 동작 사용자 정의</string>
     <string name="password_list_customization_title">비밀번호 목록 맞춤설정</string>
@@ -3921,8 +3884,6 @@
     <string name="qs_step_password_card_subtitle">비밀번호 카드에 표시되는 정보 결정</string>
     <string name="qs_step_authenticator_card_title">인증기 카드 조정</string>
     <string name="qs_step_authenticator_card_subtitle">인증기 카드 정보 및 진행률 표시 결정</string>
-    <string name="qs_step_monica_plus_title">Monica Plus</string>
-    <string name="qs_step_monica_plus_subtitle">마지막으로 추가 확장 프로그램 활성화 여부 결정</string>
     <string name="qs_finish_dialog_title">초기화 완료</string>
     <string name="qs_finish_dialog_message">설정이 완료되었습니다. 나중에 설정에서 변경하거나 확장 프로그램에서 다시 열 수 있습니다.</string>
     <string name="qs_finish">완료</string>
@@ -3994,11 +3955,6 @@
     <string name="qs_live_preview">실시간 미리보기</string>
     <string name="qs_preview_note_3_fields">선택한 필드 중 처음 3개만 카드에 표시됩니다.</string>
     <string name="qs_authenticator_preview_note">인증기 카드는 이러한 필드 및 진행 상황 설정에 따라 실시간으로 표시됩니다.</string>
-    <string name="qs_plus_activated">Monica Plus 활성화됨</string>
-    <string name="qs_plus_prompt">Monica Plus를 활성화하시겠습니까?</string>
-    <string name="qs_plus_activated_desc">이제 추가 기능을 사용할 수 있으므로 계속 사용할 수 있습니다. 초기화 후.</string>
-    <string name="qs_plus_prompt_desc">Plus 테마, 동기화 또는 확장 프로그램이 필요하십니까? 지금 활성화하거나 그냥 완료하세요.</string>
-    <string name="qs_open_monica_plus">Monica Plus 열기</string>
     <string name="qs_yes">예</string>
     <string name="qs_no">아니요</string>
 
@@ -4022,7 +3978,6 @@
     <string name="attachments_delete">삭제</string>
 
     <string name="attachment_error_too_large">파일이 너무 큽니다. 한도는 %1$s입니다.</string>
-    <string name="attachment_error_quota_exceeded">무료 계정은 비밀번호당 최대 10개의 파일을 첨부할 수 있습니다. 이 제한을 제거하려면 Plus로 업그레이드하세요.</string>
     <string name="attachment_error_premium_required">Bitwarden 첨부 파일에는 프리미엄 계정이 필요합니다.</string>
     <string name="attachment_error_offline">네트워크를 사용할 수 없습니다.</string>
     <string name="attachment_error_network">네트워크 오류(코드 %1$s).</string>
@@ -4031,7 +3986,6 @@
     <string name="attachment_error_kdbx_locked">KeePass 데이터베이스가 잠겨 있습니다.</string>
     <string name="attachment_error_kdbx_capacity">이 KeePass 데이터베이스에 비해 파일이 너무 큽니다.</string>
 
-    <string name="attachment_upgrade_plus_action">Monica Plus로 이동</string>
     <string name="attachment_upgrade_bitwarden_action">Bitwarden 업그레이드 방법 알아보기</string>
 
     <string name="attachment_kdbx_soft_limit_title">대형 첨부 파일</string>

@@ -37,8 +37,7 @@ class QuickSetupPresetTest {
 
     @Test fun presetsLeaveSecurityLanguageAndPersonalChoicesIntact() {
         val original = AppSettings(language = Language.POLISH, biometricEnabled = true,
-            autoLockMinutes = 1, screenshotProtectionEnabled = true, autofillAuthRequired = true,
-            isPlusActivated = true, colorScheme = ColorScheme.FOREST_GREEN, quickSetupCompleted = true,
+            autoLockMinutes = 1, screenshotProtectionEnabled = true, autofillAuthRequired = true, colorScheme = ColorScheme.FOREST_GREEN, quickSetupCompleted = true,
             passwordCardDisplayFields = listOf(PasswordCardDisplayField.WEBSITE))
         QuickSetupPreset.entries.forEach { preset ->
             val selected = preset.applyTo(original)
@@ -47,7 +46,6 @@ class QuickSetupPresetTest {
             assertEquals(original.autoLockMinutes, selected.autoLockMinutes)
             assertEquals(original.screenshotProtectionEnabled, selected.screenshotProtectionEnabled)
             assertEquals(original.autofillAuthRequired, selected.autofillAuthRequired)
-            assertEquals(original.isPlusActivated, selected.isPlusActivated)
             assertEquals(original.colorScheme, selected.colorScheme)
             assertEquals(original.quickSetupCompleted, selected.quickSetupCompleted)
             assertEquals(original.passwordCardDisplayFields, selected.passwordCardDisplayFields)

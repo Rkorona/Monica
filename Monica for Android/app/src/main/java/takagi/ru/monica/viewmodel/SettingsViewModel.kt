@@ -327,12 +327,6 @@ class SettingsViewModel(
         }
     }
 
-    fun updatePlusActivated(activated: Boolean) {
-        viewModelScope.launch {
-            settingsManager.updatePlusActivated(activated)
-        }
-    }
-    
     fun updateAutoHideBottomNavWhenSingleTab(enabled: Boolean) {
         viewModelScope.launch {
             settingsManager.updateAutoHideBottomNavWhenSingleTab(enabled)

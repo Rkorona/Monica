@@ -29,7 +29,6 @@ class TaiwanResourceTest {
         assertTrue(tw.getValue("biometric_login_subtitle").contains("身分"))
         assertTrue(tw.getValue("password_copied").contains("剪貼簿"))
         assertEquals("刪除未完成", tw.getValue("batch_delete_incomplete_title"))
-        assertEquals("支持 Monica Pass", tw.getValue("plus_honesty_title"))
         listOf("{USERNAME}", "{TAB}", "{PASSWORD}", "{ENTER}").forEach {
             assertTrue(tw.getValue("keepass_native_auto_type_tokens_hint").contains(it))
         }

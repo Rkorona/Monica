@@ -2004,7 +2004,6 @@
     <string name="sync_backup_description">Управление базами данных, папками и копиями</string>
     <string name="sync_backup_local">Локальная копия</string>
     <string name="sync_backup_cloud">Облачная синхронизация</string>
-    <string name="sync_backup_plus_hint">Обновитесь до Monica Plus для облачной синхронизации</string>
 
     <string name="database_folder_management_title">Управление папками баз данных</string>
     <string name="folder_management_title">Управление папками</string>
@@ -2134,31 +2133,9 @@
     <string name="error_opening_link">Ошибка открытия ссылки</string>
 
     <!-- Monica Plus -->
-    <string name="monica_plus_title">Monica Plus</string>
-    <string name="monica_plus_card_desc">С Monica Pass вы можете бесплатно активировать Monica Plus — достаточно нажать кнопку активации. Если можете, поддержите разработку Monica.</string>
-    <string name="click_to_pay">Оплатить</string>
-    <string name="monica_plus_features_title">Функции Plus</string>
-    <string name="monica_plus_features_placeholder">Скоро будет больше...</string>
-    <string name="payment_page_title">Поддержать автора</string>
-    <string name="payment_qr_code_title">QR-код для оплаты</string>
-    <string name="free_donation_toggle">Произвольная сумма</string>
-    <string name="payment_kofi_link">ko-fi.com/joyinjoester</string>
-    <string name="payment_paid_button">Я оплатил, активировать Plus</string>
 
     <!-- Saison Plus Copy -->
-    <string name="plus_title">Monica Plus</string>
-    <string name="plus_subtitle_active">Активировано</string>
-    <string name="plus_subtitle_inactive">Поддержать разработку</string>
-    <string name="plus_description">С Monica Pass вы можете бесплатно активировать Monica Plus — достаточно нажать кнопку активации. Если можете, поддержите разработку Monica.</string>
-    <string name="plus_activation_title">Статус Plus</string>
-    <string name="plus_status_activated">Активировано</string>
-    <string name="plus_payment_button">Оплатить</string>
-    <string name="plus_features_title">Функции Plus</string>
-    <string name="plus_feature_unlocked">Разблокировано</string>
-    <string name="plus_feature_locked">Требуется Plus</string>
     <string name="cd_back">Назад</string>
-    <string name="plus_thank_you">Спасибо за поддержку!</string>
-    <string name="plus_payment_links_title">Ссылки на оплату</string>
 
     <!-- TOTP Association -->
     <string name="association_options">Настройки привязки</string>
@@ -2752,8 +2729,6 @@
     <string name="extensions_password_field_customization_title">Настройка полей пароля</string>
     <string name="extensions_password_field_customization_desc">Настроить отображаемые поля карточек</string>
     <string name="target_account">Целевой аккаунт</string>
-    <string name="payment_platform_afdian">Afdian</string>
-    <string name="payment_platform_paypal">PayPal</string>
     <string name="password_field_customization_title">Настройка полей пароля</string>
     <string name="password_field_customization_notice">Отключённые поля скрыты при добавлении/редактировании.\n\nПоля с данными по-прежнему видны.</string>
     <string name="password_field_customization_system_fields">Системные поля</string>
@@ -3109,18 +3084,6 @@
     <string name="local_keepass_select_key_file">Выбрать файл ключа</string>
     <string name="local_keepass_no_key_file_selected">Файл ключа не выбран</string>
     <string name="local_keepass_key_file_selected">Файл ключа выбран</string>
-    <string name="plus_feature_premium_themes_title">Премиум-темы</string>
-    <string name="plus_feature_premium_themes_desc">Эксклюзивные цветовые палитры, например Monet.</string>
-    <string name="plus_feature_notification_validator_title">Аутентификатор в уведомлениях</string>
-    <string name="plus_feature_notification_validator_desc">Закрепите коды TOTP в панели уведомлений.</string>
-    <string name="plus_feature_validator_vibration_title">Вибрация аутентификатора</string>
-    <string name="plus_feature_validator_vibration_desc">Вибрация перед обновлением кода, чтобы не пропустить.</string>
-    <string name="plus_feature_copy_next_code_title">Умное копирование</string>
-    <string name="plus_feature_copy_next_code_desc">Если осталось менее 5 секунд, скопируется следующий код TOTP.</string>
-    <string name="plus_feature_bitwarden_sync_title">Синхронизация Bitwarden</string>
-    <string name="plus_feature_bitwarden_sync_desc">Подключение Bitwarden для синхронизации паролей, карт и других данных.</string>
-    <string name="plus_feature_keepass_webdav_title">KeePass WebDAV</string>
-    <string name="plus_feature_keepass_webdav_desc">Синхронизация KeePass (.kdbx) через WebDAV.</string>
     <string name="page_adjust_custom_title">Настройка страницы</string>
     <string name="page_adjust_custom_subtitle">Настройка макета и поведения страницы</string>
     <string name="password_list_customization_title">Настройка списка паролей</string>
@@ -3330,8 +3293,6 @@
     <string name="qs_step_password_card_subtitle">Информация на карточке пароля</string>
     <string name="qs_step_authenticator_card_title">Карточка аутентификатора</string>
     <string name="qs_step_authenticator_card_subtitle">Информация и индикатор карточки</string>
-    <string name="qs_step_monica_plus_title">Monica Plus</string>
-    <string name="qs_step_monica_plus_subtitle">Подключить дополнительные возможности</string>
     <string name="qs_finish_dialog_title">Настройка завершена</string>
     <string name="qs_finish_dialog_message">Всё готово. Можно изменить позже в «Настройках» или «Расширениях».</string>
     <string name="qs_finish">Готово</string>
@@ -3400,11 +3361,6 @@
     <string name="qs_live_preview">Предпросмотр</string>
     <string name="qs_preview_note_3_fields">На карточке только первые 3 выбранных поля.</string>
     <string name="qs_authenticator_preview_note">Карточка аутентификатора обновляется в реальном времени по выбранным настройкам.</string>
-    <string name="qs_plus_activated">Monica Plus активирован</string>
-    <string name="qs_plus_prompt">Хотите активировать Monica Plus?</string>
-    <string name="qs_plus_activated_desc">Функции Plus доступны, продолжайте пользоваться после настройки.</string>
-    <string name="qs_plus_prompt_desc">Нужны темы Plus, синхронизация или расширения? Активируйте или просто завершите.</string>
-    <string name="qs_open_monica_plus">Открыть Monica Plus</string>
     <string name="qs_yes">Да</string>
     <string name="qs_no">Нет</string>
     <string name="steam_remove_authenticator_local_hint">Если этот аутентификатор уже перенесен обратно в официальное приложение Steam или другой клиент, выберите локальное удаление. Это удалит только локальную копию Monica и не изменит аккаунт Steam.</string>
@@ -3557,7 +3513,6 @@
     <string name="attachment_error_network">Ошибка сети (код %1$s).</string>
     <string name="attachment_error_offline">Сеть недоступна.</string>
     <string name="attachment_error_premium_required">Вложения Bitwarden требуют аккаунт Premium.</string>
-    <string name="attachment_error_quota_exceeded">Бесплатные аккаунты могут прикладывать до 10 файлов на пароль. Обновитесь до Plus, чтобы убрать это ограничение.</string>
     <string name="attachment_error_too_large">Файл слишком большой. Лимит — %1$s.</string>
     <string name="attachment_kdbx_soft_limit_cancel">Отмена</string>
     <string name="attachment_kdbx_soft_limit_continue">Продолжить</string>
@@ -3584,7 +3539,6 @@
     <string name="attachment_state_failed">Ошибка</string>
     <string name="attachment_state_pending">Не скачано</string>
     <string name="attachment_upgrade_bitwarden_action">Как обновить Bitwarden</string>
-    <string name="attachment_upgrade_plus_action">Перейти в Monica Plus</string>
     <string name="attachments">Вложения</string>
     <string name="attachments_add">Добавить вложение</string>
     <string name="attachments_delete">Удалить</string>

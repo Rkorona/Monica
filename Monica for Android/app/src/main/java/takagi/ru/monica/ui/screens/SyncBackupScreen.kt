@@ -37,8 +37,7 @@ fun SyncBackupScreen(
     onNavigateToLocalKeePass: () -> Unit = {},  // 本地 KeePass 数据库管理
     onNavigateToMdbx: () -> Unit = {},
     onNavigateToBitwarden: () -> Unit = {},  // Bitwarden 集成入口
-    onNavigateToLanSync: () -> Unit = {},
-    isPlusActivated: Boolean = false
+    onNavigateToLanSync: () -> Unit = {}
 ) {
     val scrollState = rememberScrollState()
 
@@ -89,8 +88,7 @@ fun SyncBackupScreen(
                 SyncBackupItem(Icons.Default.Wifi, Setting.LAN_TITLE,
                     Setting.LAN_TITLE.summary(), onNavigateToLanSync)
                 SyncBackupItem(Icons.Default.CloudSync, Setting.SYNC_BACKUP_BITWARDEN_SYNC_TITLE,
-                    Setting.SYNC_BACKUP_BITWARDEN_SYNC_TITLE.summary(), onNavigateToBitwarden,
-                    enabled = isPlusActivated, badge = if (isPlusActivated) null else "Plus")
+                    Setting.SYNC_BACKUP_BITWARDEN_SYNC_TITLE.summary(), onNavigateToBitwarden)
             }
             SyncBackupSection(title = stringResource(R.string.quick_action_backup)) {
                 SyncBackupItem(Icons.Default.Folder, Setting.FOLDER_BACKUP,
@@ -106,38 +104,6 @@ fun SyncBackupScreen(
                 SyncBackupItem(Icons.Default.Upload, Setting.IMPORT_DATA,
                     Setting.IMPORT_DATA.summary(), onNavigateToImportData)
             }
-            // 提示卡片
-            if (!isPlusActivated) {
-                Card(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(16.dp),
-                    colors = CardDefaults.cardColors(
-                        containerColor = MaterialTheme.colorScheme.tertiaryContainer
-                    )
-                ) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(16.dp),
-                        horizontalArrangement = Arrangement.spacedBy(12.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Icon(
-                            Icons.Default.Star,
-                            contentDescription = null,
-                            tint = MaterialTheme.colorScheme.onTertiaryContainer,
-                            modifier = Modifier.size(24.dp)
-                        )
-                        Text(
-                            stringResource(R.string.sync_backup_plus_hint),
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onTertiaryContainer
-                        )
-                    }
-                }
-            }
-            
             Spacer(modifier = Modifier.height(32.dp))
         }
     }
@@ -163,13 +129,9 @@ private fun SyncBackupItem(
     setting: Setting,
     description: String = setting.summary(),
     onClick: () -> Unit,
-    enabled: Boolean = true,
-    badge: String? = null
+    enabled: Boolean = true
 ) {
-    val title = setting.title()
-    SettingsPanelRow(icon, setting, description, onClick, enabled,
-        trailing = if (badge != null) {{ Text(badge, style = MaterialTheme.typography.labelSmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant) }} else null)
+    SettingsPanelRow(icon, setting, description, onClick, enabled)
 }
 
 

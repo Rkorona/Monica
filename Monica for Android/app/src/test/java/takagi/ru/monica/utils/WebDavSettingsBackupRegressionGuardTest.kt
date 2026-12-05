@@ -40,7 +40,6 @@ class WebDavSettingsBackupRegressionGuardTest {
 
         assertTrue(backupModel.contains("val bottomNavVisibilitySteam: Boolean = false"))
         assertTrue(backupModel.contains("val steamMiniProfileBackgroundEnabled: Boolean = false"))
-        assertFalse(backupModel.contains("isPlusActivated"))
 
         val snapshotMapping = source.substringAfter(
             "private fun PageAdjustmentSettingsSnapshot.toBackupEntry()"
@@ -60,22 +59,17 @@ class WebDavSettingsBackupRegressionGuardTest {
     }
 
     @Test
-    fun restoredPlusPreferencesStayInactiveUntilPlusIsActivatedLocally() {
+    fun restoredPreferencesStayGatedByTheirOwnSwitches() {
         val steamSource = projectFile("app/src/main/java/takagi/ru/monica/steam/ui/SteamScreen.kt")
         val totpSource = projectFile("app/src/main/java/takagi/ru/monica/ui/components/TotpCodeCard.kt")
         val totpListSource = projectFile("app/src/main/java/takagi/ru/monica/ui/totp/TotpListContent.kt")
         val mainSource = projectFile("app/src/main/java/takagi/ru/monica/MainActivity.kt")
 
-        assertTrue(
-            Regex(
-                "appSettings\\.isPlusActivated\\s*&&\\s*" +
-                    "appSettings\\.steamMiniProfileBackgroundEnabled"
-            ).containsMatchIn(steamSource)
-        )
-        assertTrue(totpSource.contains("settings.isPlusActivated &&"))
+        assertTrue(steamSource.contains("appSettings.steamMiniProfileBackgroundEnabled"))
         assertTrue(totpListSource.contains("appSettings.validatorVibrationEnabled"))
         assertTrue(totpSource.contains("settings.copyNextCodeWhenExpiring"))
-        assertTrue(mainSource.contains("effectiveColorSchemeForPlusAccess("))
+        assertTrue(mainSource.contains("colorScheme = settings.colorScheme,"))
+        assertFalse(mainSource.contains("PLUS_ONLY_COLOR_SCHEMES"))
     }
 
     @Test

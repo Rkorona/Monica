@@ -255,7 +255,7 @@ class PortugueseUiInstrumentedTest(private val selectedLanguage: Language, priva
                     settingsViewModel = viewModel, securityManager = securityManager,
                     onSkip = {}, onFinish = {}, onOpenMasterPassword = {}, onOpenSecurityQuestions = {},
                     onOpenAutofillSettings = {}, onOpenBitwardenSettings = {}, onOpenWebDavBackup = {},
-                    onOpenLocalKeePass = {}, onOpenImportData = {}, onOpenMonicaPlus = {},
+                    onOpenLocalKeePass = {}, onOpenImportData = {},
                 )
             }
         }

@@ -54,8 +54,7 @@ internal class LegacyImageAttachmentSupport(context: Context) {
                 BitmapFactory.decodeByteArray(bytes, 0, bytes.size, options)
                 facade.addInlineAttachment(AttachmentFacade.InlineUploadRequest(
                     owner = AttachmentOwner.secureItem(item.id), source = AttachmentSource.LOCAL,
-                    fileName = fileName(item, index), mimeType = options.outMimeType ?: "application/octet-stream", bytes = bytes,
-                    isPlusActivated = true
+                    fileName = fileName(item, index), mimeType = options.outMimeType ?: "application/octet-stream", bytes = bytes
                 ))
             }
         }

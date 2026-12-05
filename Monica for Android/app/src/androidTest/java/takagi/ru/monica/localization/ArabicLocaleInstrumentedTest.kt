@@ -57,7 +57,7 @@ class ArabicLocaleInstrumentedTest {
         try {
             val localized = LocaleHelper.setLocale(context, Language.ARABIC)
             val contract = JSONArray(instrumentation.context.assets.open("arabic-ARABIC-resource-contract.json").bufferedReader().use { it.readText() })
-            assertTrue(contract.length() > 7_370)
+            assertTrue(contract.length() > 7_300)
             repeat(contract.length()) { index ->
                 val entry = contract.getJSONObject(index)
                 val name = entry.getString("name")

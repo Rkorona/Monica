@@ -11,7 +11,6 @@ internal fun attachmentErrorMessage(context: Context, error: Throwable): String 
     val failure = normalizeAttachmentFailure(error)
     val resource = when (failure) {
         is AttachmentError.TooLarge -> R.string.attachment_error_too_large
-        AttachmentError.QuotaExceeded -> R.string.attachment_error_quota_exceeded
         AttachmentError.PremiumRequired -> R.string.attachment_error_premium_required
         AttachmentError.Offline -> R.string.attachment_error_offline
         is AttachmentError.NetworkError -> {

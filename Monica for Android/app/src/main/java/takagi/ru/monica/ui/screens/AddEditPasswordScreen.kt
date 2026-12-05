@@ -2879,7 +2879,7 @@ private fun PasswordEntryEditor(
                                     if (!EmbeddedWalletContent.isMetadata(field.title)) null else
                                         (EmbeddedWalletContent.read(field.value) as? EmbeddedWalletContent.ReadResult.Available)?.snapshot
                                 }
-                                walletDrafts.persist(target, snapshots, settings.isPlusActivated)
+                                walletDrafts.persist(target, snapshots)
                                 if (commit != null) viewModel.publishEmbeddedContent(targetId, commit)
                             }
                         pendingAttachmentOwners.forEach { (attachmentOwnerId, pendingDrafts) ->
@@ -2895,7 +2895,6 @@ private fun PasswordEntryEditor(
                                 context = context,
                                 passwordId = attachmentOwnerId,
                                 pendingDrafts = pendingDrafts,
-                                isPlusActivated = settings.isPlusActivated,
                                 attachmentSource = if (draftKeePassContext != null) {
                                     takagi.ru.monica.attachments.model.AttachmentSource.KEEPASS
                                 } else {
@@ -2903,7 +2902,7 @@ private fun PasswordEntryEditor(
                                 },
                                 keepassContext = draftKeePassContext,
                                 persistAttachment = { uri, acceptSoftLimit ->
-                                    passwordAttachmentEdits.persist(attachmentOwnerId, uri, settings.isPlusActivated, acceptSoftLimit)
+                                    passwordAttachmentEdits.persist(attachmentOwnerId, uri, acceptSoftLimit)
                                 }
                             )
                         }
@@ -4711,7 +4710,6 @@ private fun PasswordEntryEditor(
                         onOpenChange = { editingContentSection = if (it) "ATTACHMENTS" else null }) {
                     takagi.ru.monica.attachments.ui.AttachmentsEditSection(
                         passwordId = if (editsExistingCredential) passwordId ?: -1L else -1L,
-                        isPlusActivated = settings.isPlusActivated,
                         attachmentSource = if (attachmentVaultId != null) {
                             takagi.ru.monica.attachments.model.AttachmentSource.BITWARDEN
                         } else if (editKeePassContext != null) {
@@ -4724,7 +4722,7 @@ private fun PasswordEntryEditor(
                             takagi.ru.monica.bitwarden.BitwardenVaultPremiumStore.isPremium(context, it)
                         } ?: true,
                         persistAttachment = { uri, acceptSoftLimit ->
-                            passwordAttachmentEdits.persist(requireNotNull(passwordId), uri, settings.isPlusActivated, acceptSoftLimit)
+                            passwordAttachmentEdits.persist(requireNotNull(passwordId), uri, acceptSoftLimit)
                         },
                         removeAttachment = { attachmentId ->
                             passwordAttachmentEdits.remove(requireNotNull(passwordId), attachmentId)

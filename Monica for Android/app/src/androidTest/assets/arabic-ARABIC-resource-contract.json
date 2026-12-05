@@ -4729,36 +4729,6 @@
     ]
   },
   {
-    "name": "exchange_skip_extension",
-    "type": "string",
-    "values": {
-      "text": "%d × مفتاح المرور له امتداد غير معروف أو غير صالح"
-    },
-    "arguments": [
-      "integer"
-    ]
-  },
-  {
-    "name": "exchange_skip_prf",
-    "type": "string",
-    "values": {
-      "text": "%d × يتطلب مفتاح المرور امتداد تشفير غير مدعوم (PRF / hmac-secret)"
-    },
-    "arguments": [
-      "integer"
-    ]
-  },
-  {
-    "name": "exchange_skip_blob",
-    "type": "string",
-    "values": {
-      "text": "%d × يحتوي مفتاح المرور على بيانات إضافية غير مدعومة (credBlob/largeBlob)"
-    },
-    "arguments": [
-      "integer"
-    ]
-  },
-  {
     "name": "exchange_skip_payment",
     "type": "string",
     "values": {
@@ -18193,22 +18163,6 @@
     "type": "string",
     "values": {
       "text": "استخدم العمل الفني"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_unlock_confirmation",
-    "type": "string",
-    "values": {
-      "text": "لقد قمت بالدفع بحسن نية. تأكيد فتح Monica Plus."
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_unlock_confirm_button",
-    "type": "string",
-    "values": {
-      "text": "تأكيد فتح القفل"
     },
     "arguments": []
   },
@@ -38851,14 +38805,6 @@
     "arguments": []
   },
   {
-    "name": "sync_backup_plus_hint",
-    "type": "string",
-    "values": {
-      "text": "قم بالترقية إلى Monica Plus لفتح المزيد من ميزات المزامنة السحابية"
-    },
-    "arguments": []
-  },
-  {
     "name": "database_folder_management_title",
     "type": "string",
     "values": {
@@ -39872,186 +39818,10 @@
     "arguments": []
   },
   {
-    "name": "monica_plus_title",
-    "type": "string",
-    "values": {
-      "text": "Monica بلس"
-    },
-    "arguments": []
-  },
-  {
-    "name": "monica_plus_card_desc",
-    "type": "string",
-    "values": {
-      "text": "مع Monica Pass، يمكنك تفعيل Monica Plus مجانًا — فقط اضغط على زر التنشيط. إذا كان بإمكانك، يرجى دعم تطوير Monica."
-    },
-    "arguments": []
-  },
-  {
-    "name": "click_to_pay",
-    "type": "string",
-    "values": {
-      "text": "ادفع الآن"
-    },
-    "arguments": []
-  },
-  {
-    "name": "monica_plus_features_title",
-    "type": "string",
-    "values": {
-      "text": "مميزات اضافية"
-    },
-    "arguments": []
-  },
-  {
-    "name": "monica_plus_features_placeholder",
-    "type": "string",
-    "values": {
-      "text": "المزيد من الميزات قريبا..."
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_page_title",
-    "type": "string",
-    "values": {
-      "text": "دعم المؤلف"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_qr_code_title",
-    "type": "string",
-    "values": {
-      "text": "رمز الدفع QR"
-    },
-    "arguments": []
-  },
-  {
-    "name": "free_donation_toggle",
-    "type": "string",
-    "values": {
-      "text": "المبلغ المخصص"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_kofi_link",
-    "type": "string",
-    "values": {
-      "text": "ko-fi.com/joyinjoester"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_paid_button",
-    "type": "string",
-    "values": {
-      "text": "لقد قمت بالدفع – قم بتفعيل Plus"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_title",
-    "type": "string",
-    "values": {
-      "text": "Monica بلس"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_subtitle_active",
-    "type": "string",
-    "values": {
-      "text": "مفعل"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_subtitle_inactive",
-    "type": "string",
-    "values": {
-      "text": "دعم التطوير"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_description",
-    "type": "string",
-    "values": {
-      "text": "مع Monica Pass، يمكنك تفعيل Monica Plus مجانًا — فقط اضغط على زر التنشيط. إذا كان بإمكانك، يرجى دعم تطوير Monica."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_activation_title",
-    "type": "string",
-    "values": {
-      "text": "الحالة الزائدة"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_status_activated",
-    "type": "string",
-    "values": {
-      "text": "مفعل"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_payment_button",
-    "type": "string",
-    "values": {
-      "text": "ادفع الآن"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_features_title",
-    "type": "string",
-    "values": {
-      "text": "مميزات اضافية"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_unlocked",
-    "type": "string",
-    "values": {
-      "text": "مفتوح"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_locked",
-    "type": "string",
-    "values": {
-      "text": "يتطلب زائد"
-    },
-    "arguments": []
-  },
-  {
     "name": "cd_back",
     "type": "string",
     "values": {
       "text": "رجوع"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_thank_you",
-    "type": "string",
-    "values": {
-      "text": "شكرا لدعمكم!"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_payment_links_title",
-    "type": "string",
-    "values": {
-      "text": "روابط الدفع"
     },
     "arguments": []
   },
@@ -45254,22 +45024,6 @@
     "arguments": []
   },
   {
-    "name": "payment_platform_afdian",
-    "type": "string",
-    "values": {
-      "text": "افديان"
-    },
-    "arguments": []
-  },
-  {
-    "name": "payment_platform_paypal",
-    "type": "string",
-    "values": {
-      "text": "PayPal"
-    },
-    "arguments": []
-  },
-  {
     "name": "password_field_customization_title",
     "type": "string",
     "values": {
@@ -48329,102 +48083,6 @@
     "arguments": []
   },
   {
-    "name": "plus_feature_premium_themes_title",
-    "type": "string",
-    "values": {
-      "text": "موضوعات مميزة"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_premium_themes_desc",
-    "type": "string",
-    "values": {
-      "text": "افتح لوحات السمات الحصرية مثل Monet."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_notification_validator_title",
-    "type": "string",
-    "values": {
-      "text": "موثق الإشعارات"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_notification_validator_desc",
-    "type": "string",
-    "values": {
-      "text": "قم بتثبيت رموز TOTP في مركز الإشعارات للوصول السريع."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_validator_vibration_title",
-    "type": "string",
-    "values": {
-      "text": "اهتزاز جهاز المصادقة"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_validator_vibration_desc",
-    "type": "string",
-    "values": {
-      "text": "قم بالاهتزاز قبل تحديث الرمز حتى لا تفوت نافذة الإدخال."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_copy_next_code_title",
-    "type": "string",
-    "values": {
-      "text": "نسخة ذكية للرمز التالي"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_copy_next_code_desc",
-    "type": "string",
-    "values": {
-      "text": "إذا بقي أقل من 5 ثوانٍ، فستحصل النسخة تلقائيًا على رمز TOTP التالي."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_bitwarden_sync_title",
-    "type": "string",
-    "values": {
-      "text": "مزامنة Bitwarden"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_bitwarden_sync_desc",
-    "type": "string",
-    "values": {
-      "text": "قم بتوصيل Bitwarden لمزامنة كلمات المرور والبطاقات والبيانات الأخرى عبر الأجهزة."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_keepass_webdav_title",
-    "type": "string",
-    "values": {
-      "text": "KeePass WebDAV"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_feature_keepass_webdav_desc",
-    "type": "string",
-    "values": {
-      "text": "مزامنة بيانات KeePass (.kdbx) من خلال WebDAV."
-    },
-    "arguments": []
-  },
-  {
     "name": "page_adjust_custom_title",
     "type": "string",
     "values": {
@@ -50128,22 +49786,6 @@
     "arguments": []
   },
   {
-    "name": "qs_step_monica_plus_title",
-    "type": "string",
-    "values": {
-      "text": "Monica بلس"
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_step_monica_plus_subtitle",
-    "type": "string",
-    "values": {
-      "text": "قرر أخيرًا ما إذا كنت تريد تمكين المزيد من الامتدادات أم لا"
-    },
-    "arguments": []
-  },
-  {
     "name": "qs_finish_dialog_title",
     "type": "string",
     "values": {
@@ -50723,46 +50365,6 @@
     "arguments": []
   },
   {
-    "name": "qs_plus_activated",
-    "type": "string",
-    "values": {
-      "text": "تم تفعيل Monica Plus"
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_plus_prompt",
-    "type": "string",
-    "values": {
-      "text": "هل تريد تفعيل Monica Plus؟"
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_plus_activated_desc",
-    "type": "string",
-    "values": {
-      "text": "الميزات الإضافية متوفرة الآن، يمكنك الاستمرار في استخدامها بعد التهيئة."
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_plus_prompt_desc",
-    "type": "string",
-    "values": {
-      "text": "هل تحتاج إلى سمات Plus أو مزامنة أو ملحقات؟ قم بالتفعيل الآن، أو انتهي فقط."
-    },
-    "arguments": []
-  },
-  {
-    "name": "qs_open_monica_plus",
-    "type": "string",
-    "values": {
-      "text": "افتح Monica بلس"
-    },
-    "arguments": []
-  },
-  {
     "name": "qs_yes",
     "type": "string",
     "values": {
@@ -50929,14 +50531,6 @@
     ]
   },
   {
-    "name": "attachment_error_quota_exceeded",
-    "type": "string",
-    "values": {
-      "text": "يمكن للحسابات المجانية إرفاق ما يصل إلى 10 ملفات لكل كلمة مرور. قم بالترقية إلى Plus لإزالة هذا الحد."
-    },
-    "arguments": []
-  },
-  {
     "name": "attachment_error_premium_required",
     "type": "string",
     "values": {
@@ -50991,14 +50585,6 @@
     "type": "string",
     "values": {
       "text": "الملف كبير جدًا بالنسبة لقاعدة بيانات KeePass هذه."
-    },
-    "arguments": []
-  },
-  {
-    "name": "attachment_upgrade_plus_action",
-    "type": "string",
-    "values": {
-      "text": "انتقل إلى Monica Plus"
     },
     "arguments": []
   },
@@ -59659,22 +59245,6 @@
     "type": "string",
     "values": {
       "text": "يتم الاحتفاظ بالبيانات الأصلية. لا تقم بمسح بيانات التطبيق أو إلغاء تثبيت التطبيق."
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_honesty_title",
-    "type": "string",
-    "values": {
-      "text": "دعم Monica Pass"
-    },
-    "arguments": []
-  },
-  {
-    "name": "plus_honesty_body",
-    "type": "string",
-    "values": {
-      "text": "أحتفظ بـ Monica Pass بمفردي في أوقات فراغي. إنه ** مجاني تمامًا ** والكود هو ** مفتوح المصدر بالكامل **، لذا يمكنك الاطلاع عليه في أي وقت. \n\n** يمكنك التحكم في كلمات المرور والبيانات الخاصة بك **، بما في ذلك ما إذا كان سيتم نسخها احتياطيًا أو مزامنتها لهم. لا أستطيع رؤيتهم، ولن أجني المال منهم. \n\nإذا كان ذلك قد ساعدك، **التبرعات بأي مبلغ ** هي موضع ترحيب. 2 دولار أمريكي هو مجرد مبلغ مقترح اخترته؛ لا تتردد في خفضه. أنا أقدر كل مساهمة. \n\n** لا حاجة للتبرع؛ فقط استمتع باستخدامه مجانًا. ** إن معرفة أن الأشخاص يستخدمونه ويجدونه مفيدًا يجعله مفيدًا بالفعل بالنسبة لي."
     },
     "arguments": []
   },

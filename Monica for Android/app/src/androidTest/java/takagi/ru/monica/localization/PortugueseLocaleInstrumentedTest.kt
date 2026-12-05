@@ -112,7 +112,7 @@ class PortugueseLocaleInstrumentedTest(private val language: Language, private v
     @Test fun androidCanReadAndFormatEveryTranslatedString() {
         val localized = context.withLocale(tag)
         val contract = JSONArray(instrumentation.context.assets.open("portuguese-format-contract.json").bufferedReader().use { it.readText() })
-        assertTrue("Complete source contract", contract.length() > 7_000)
+        assertTrue("Complete source contract", contract.length() > 6_700)
         repeat(contract.length()) { index ->
             val entry = contract.getJSONObject(index)
             val name = entry.getString("name")

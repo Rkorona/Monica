@@ -10516,16 +10516,6 @@
             column="13"/>
     </issue>
 
-    <issue
-        id="MissingTranslation"
-        message="&quot;sync_backup_plus_hint&quot; is not translated in &quot;vi&quot; (Vietnamese) or &quot;ja&quot; (Japanese)"
-        errorLine1="    &lt;string name=&quot;sync_backup_plus_hint&quot;>Upgrade to Monica Plus to unlock more cloud sync features&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="1864"
-            column="13"/>
-    </issue>
 
     <issue
         id="MissingTranslation"
@@ -11539,16 +11529,6 @@
             column="13"/>
     </issue>
 
-    <issue
-        id="MissingTranslation"
-        message="&quot;free_donation_toggle&quot; is not translated in &quot;vi&quot; (Vietnamese), &quot;ja&quot; (Japanese), &quot;zh&quot; (Chinese)"
-        errorLine1="    &lt;string name=&quot;free_donation_toggle&quot;>自由打赏&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="1975"
-            column="13"/>
-    </issue>
 
     <issue
         id="MissingTranslation"
@@ -11561,16 +11541,6 @@
             column="13"/>
     </issue>
 
-    <issue
-        id="MissingTranslation"
-        message="&quot;payment_paid_button&quot; is not translated in &quot;vi&quot; (Vietnamese), &quot;ja&quot; (Japanese), &quot;zh&quot; (Chinese)"
-        errorLine1="    &lt;string name=&quot;payment_paid_button&quot;>我已付款，激活plus&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="1977"
-            column="13"/>
-    </issue>
 
     <issue
         id="MissingTranslation"
@@ -23668,16 +23638,6 @@
             column="13"/>
     </issue>
 
-    <issue
-        id="UnusedResources"
-        message="The resource `R.string.monica_plus_features_placeholder` appears to be unused"
-        errorLine1="    &lt;string name=&quot;monica_plus_features_placeholder&quot;>更多功能敬请期待...&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="1972"
-            column="13"/>
-    </issue>
 
     <issue
         id="UnusedResources"
@@ -23701,38 +23661,8 @@
             column="13"/>
     </issue>
 
-    <issue
-        id="UnusedResources"
-        message="The resource `R.string.plus_description` appears to be unused"
-        errorLine1="    &lt;string name=&quot;plus_description&quot;>支持 Monica 的开发，作者快没钱饿死了&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="1984"
-            column="13"/>
-    </issue>
 
-    <issue
-        id="UnusedResources"
-        message="The resource `R.string.plus_payment_button` appears to be unused"
-        errorLine1="    &lt;string name=&quot;plus_payment_button&quot;>点击付款&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="1987"
-            column="13"/>
-    </issue>
 
-    <issue
-        id="UnusedResources"
-        message="The resource `R.string.plus_features_title` appears to be unused"
-        errorLine1="    &lt;string name=&quot;plus_features_title&quot;>Plus 功能&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="1988"
-            column="13"/>
-    </issue>
 
     <issue
         id="UnusedResources"
@@ -25692,27 +25622,7 @@
             column="13"/>
     </issue>
 
-    <issue
-        id="UnusedResources"
-        message="The resource `R.string.plus_feature_keepass_webdav_title` appears to be unused"
-        errorLine1="    &lt;string name=&quot;plus_feature_keepass_webdav_title&quot;>KeePass WebDAV&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="2924"
-            column="13"/>
-    </issue>
 
-    <issue
-        id="UnusedResources"
-        message="The resource `R.string.plus_feature_keepass_webdav_desc` appears to be unused"
-        errorLine1="    &lt;string name=&quot;plus_feature_keepass_webdav_desc&quot;>Sync KeePass (.kdbx) data through WebDAV.&lt;/string>"
-        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="2925"
-            column="13"/>
-    </issue>
 
     <issue
         id="UnusedResources"
@@ -26913,38 +26823,8 @@
             column="53"/>
     </issue>
 
-    <issue
-        id="TypographyEllipsis"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        errorLine1="    &lt;string name=&quot;monica_plus_features_placeholder&quot;>さらに多くの機能を準備中です...&lt;/string>"
-        errorLine2="                                                    ~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values-ja/strings.xml"
-            line="1760"
-            column="53"/>
-    </issue>
 
-    <issue
-        id="TypographyEllipsis"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        errorLine1="    &lt;string name=&quot;monica_plus_features_placeholder&quot;>Them tinh nang se duoc cap nhat som...&lt;/string>"
-        errorLine2="                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="src/main/res/values-vi/strings.xml"
-            line="1766"
-            column="53"/>
-    </issue>
 
-    <issue
-        id="TypographyEllipsis"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        errorLine1="    &lt;string name=&quot;monica_plus_features_placeholder&quot;>更多功能敬请期待...&lt;/string>"
-        errorLine2="                                                    ~~~~~~~~~~~">
-        <location
-            file="src/main/res/values/strings.xml"
-            line="1972"
-            column="53"/>
-    </issue>
 
     <issue
         id="TypographyEllipsis"
@@ -27144,16 +27024,6 @@
             column="44"/>
     </issue>
 
-    <issue
-        id="TypographyEllipsis"
-        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
-        errorLine1="    &lt;string name=&quot;monica_plus_features_placeholder&quot;>更多功能敬请期待...&lt;/string>"
-        errorLine2="                                                    ~~~~~~~~~~~">
-        <location
-            file="src/main/res/values-zh/strings.xml"
-            line="2752"
-            column="53"/>
-    </issue>
 
     <issue
         id="TypographyEllipsis"

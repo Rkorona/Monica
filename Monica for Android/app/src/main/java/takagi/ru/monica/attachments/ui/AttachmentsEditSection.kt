@@ -70,7 +70,6 @@ data class AttachmentPendingDraft(
 @Composable
 fun AttachmentsEditSection(
     passwordId: Long,
-    isPlusActivated: Boolean,
     modifier: Modifier = Modifier,
     attachmentSource: AttachmentSource = AttachmentSource.LOCAL,
     bitwardenContext: AttachmentFacade.BitwardenContext? = null,
@@ -83,7 +82,6 @@ fun AttachmentsEditSection(
     removeAttachment: (suspend (Long) -> Unit)? = null
 ) = AttachmentsEditSection(
     owner = passwordId.takeIf { it > 0L }?.let { AttachmentOwner.password(it) },
-    isPlusActivated = isPlusActivated,
     modifier = modifier,
     attachmentSource = attachmentSource,
     bitwardenContext = bitwardenContext,
@@ -99,7 +97,6 @@ fun AttachmentsEditSection(
 @Composable
 fun AttachmentsEditSection(
     owner: AttachmentOwner?,
-    isPlusActivated: Boolean,
     modifier: Modifier = Modifier,
     attachmentSource: AttachmentSource = AttachmentSource.LOCAL,
     bitwardenContext: AttachmentFacade.BitwardenContext? = null,
@@ -147,8 +144,7 @@ fun AttachmentsEditSection(
                 } else {
                     facade.addAttachment(
                         AttachmentFacade.UploadRequest(
-                            owner = requireNotNull(owner), source = attachmentSource, uri = uri,
-                            isPlusActivated = isPlusActivated, bitwardenPremium = bitwardenPremium,
+                            owner = requireNotNull(owner), source = attachmentSource, uri = uri, bitwardenPremium = bitwardenPremium,
                             bitwardenContext = bitwardenContext, keepassContext = keepassContext,
                             kdbxSoftLimitAccepted = acceptSoftLimit
                         )
@@ -281,7 +277,6 @@ suspend fun flushPendingDraftsTo(
     context: android.content.Context,
     passwordId: Long,
     pendingDrafts: SnapshotStateList<AttachmentPendingDraft>,
-    isPlusActivated: Boolean,
     attachmentSource: AttachmentSource = AttachmentSource.LOCAL,
     bitwardenContext: AttachmentFacade.BitwardenContext? = null,
     bitwardenPremium: Boolean = true,
@@ -292,7 +287,6 @@ suspend fun flushPendingDraftsTo(
     context = context,
     owner = AttachmentOwner.password(passwordId),
     pendingDrafts = pendingDrafts,
-    isPlusActivated = isPlusActivated,
     attachmentSource = attachmentSource,
     bitwardenContext = bitwardenContext,
     bitwardenPremium = bitwardenPremium,
@@ -305,7 +299,6 @@ suspend fun flushPendingDraftsTo(
     context: android.content.Context,
     owner: AttachmentOwner,
     pendingDrafts: SnapshotStateList<AttachmentPendingDraft>,
-    isPlusActivated: Boolean,
     attachmentSource: AttachmentSource = AttachmentSource.LOCAL,
     bitwardenContext: AttachmentFacade.BitwardenContext? = null,
     bitwardenPremium: Boolean = true,
@@ -325,7 +318,6 @@ suspend fun flushPendingDraftsTo(
                     owner = owner,
                     source = attachmentSource,
                     uri = draft.uri,
-                    isPlusActivated = isPlusActivated,
                     bitwardenPremium = bitwardenPremium,
                     bitwardenContext = bitwardenContext,
                     keepassContext = keepassContext,

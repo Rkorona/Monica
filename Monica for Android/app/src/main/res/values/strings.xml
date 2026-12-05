@@ -2576,7 +2576,6 @@
     <string name="sync_backup_description">Manage databases, folders and backups</string>
     <string name="sync_backup_local">Local Backup</string>
     <string name="sync_backup_cloud">Cloud Sync</string>
-    <string name="sync_backup_plus_hint">Upgrade to Monica Plus to unlock more cloud sync features</string>
 
     <string name="database_folder_management_title">Database Folder Management</string>
     <string name="folder_management_title">Folder Management</string>
@@ -2715,31 +2714,9 @@
     <string name="error_opening_link">Error opening link</string>
 
     <!-- Monica Plus -->
-    <string name="monica_plus_title">Monica Plus</string>
-    <string name="monica_plus_card_desc">With Monica Pass, you can activate Monica Plus for free — just tap the activate button. If you can, please support Monica\'s development.</string>
-    <string name="click_to_pay">Pay now</string>
-    <string name="monica_plus_features_title">Plus features</string>
-    <string name="monica_plus_features_placeholder">More features coming soon...</string>
-    <string name="payment_page_title">Support the author</string>
-    <string name="payment_qr_code_title">Payment QR code</string>
-    <string name="free_donation_toggle">Custom amount</string>
-    <string name="payment_kofi_link">ko-fi.com/joyinjoester</string>
-    <string name="payment_paid_button">I\'ve paid — activate Plus</string>
 
     <!-- Saison Plus Copy -->
-    <string name="plus_title">Monica Plus</string>
-    <string name="plus_subtitle_active">Activated</string>
-    <string name="plus_subtitle_inactive">Support development</string>
-    <string name="plus_description">With Monica Pass, you can activate Monica Plus for free — just tap the activate button. If you can, please support Monica\'s development.</string>
-    <string name="plus_activation_title">Plus status</string>
-    <string name="plus_status_activated">Activated</string>
-    <string name="plus_payment_button">Pay now</string>
-    <string name="plus_features_title">Plus features</string>
-    <string name="plus_feature_unlocked">Unlocked</string>
-    <string name="plus_feature_locked">Requires Plus</string>
     <string name="cd_back">Back</string>
-    <string name="plus_thank_you">Thank you for your support!</string>
-    <string name="plus_payment_links_title">Payment links</string>
 
     <!-- TOTP Association -->
     <string name="association_options">Association Options</string>
@@ -3400,8 +3377,6 @@
     <string name="extensions_password_field_customization_title">Add password field customization</string>
     <string name="extensions_password_field_customization_desc">Customize which field cards are shown</string>
     <string name="target_account">Target account</string>
-    <string name="payment_platform_afdian">Afdian</string>
-    <string name="payment_platform_paypal">PayPal</string>
     <string name="password_field_customization_title">Add password field customization</string>
     <string name="password_field_customization_notice">Disabled fields are hidden when adding or editing.\n\nFields with existing data still appear.</string>
     <string name="password_field_customization_system_fields">System fields</string>
@@ -3772,18 +3747,6 @@
     <string name="local_keepass_export_key_file_copy">Export copy</string>
     <string name="local_keepass_delete_key_file_copy">Delete copy</string>
     <string name="local_keepass_delete_key_file_copy_confirm">Only Monica\'s private copy will be deleted. The original external key file remains unchanged.</string>
-    <string name="plus_feature_premium_themes_title">Premium themes</string>
-    <string name="plus_feature_premium_themes_desc">Unlock exclusive theme palettes such as Monet.</string>
-    <string name="plus_feature_notification_validator_title">Notification authenticator</string>
-    <string name="plus_feature_notification_validator_desc">Pin TOTP codes in the notification shade for quick access.</string>
-    <string name="plus_feature_validator_vibration_title">Authenticator vibration</string>
-    <string name="plus_feature_validator_vibration_desc">Vibrate before a code refreshes so you do not miss the input window.</string>
-    <string name="plus_feature_copy_next_code_title">Smart next-code copy</string>
-    <string name="plus_feature_copy_next_code_desc">If less than 5 seconds remain, copy will automatically grab the next TOTP code.</string>
-    <string name="plus_feature_bitwarden_sync_title">Bitwarden sync</string>
-    <string name="plus_feature_bitwarden_sync_desc">Connect Bitwarden to sync passwords, cards, and other data across devices.</string>
-    <string name="plus_feature_keepass_webdav_title">KeePass WebDAV</string>
-    <string name="plus_feature_keepass_webdav_desc">Sync KeePass (.kdbx) data through WebDAV.</string>
     <string name="page_adjust_custom_title">Page Adjustment Customization</string>
     <string name="page_adjust_custom_subtitle">Customize page layout and display behavior</string>
     <string name="password_list_customization_title">Password List Customization</string>
@@ -3994,8 +3957,6 @@
     <string name="qs_step_password_card_subtitle">Decide what info the password card shows</string>
     <string name="qs_step_authenticator_card_title">Authenticator card adjustment</string>
     <string name="qs_step_authenticator_card_subtitle">Decide authenticator card info and progress display</string>
-    <string name="qs_step_monica_plus_title">Monica Plus</string>
-    <string name="qs_step_monica_plus_subtitle">Finally decide whether to enable more extensions</string>
     <string name="qs_finish_dialog_title">Initialization complete</string>
     <string name="qs_finish_dialog_message">All set. You can change these later in Settings or reopen this from Extensions.</string>
     <string name="qs_finish">Finish</string>
@@ -4068,11 +4029,6 @@
     <string name="qs_live_preview">Live preview</string>
     <string name="qs_preview_note_3_fields">Only the first 3 of selected fields will be shown on the card.</string>
     <string name="qs_authenticator_preview_note">Authenticator card will display in real-time based on these field and progress settings.</string>
-    <string name="qs_plus_activated">Monica Plus activated</string>
-    <string name="qs_plus_prompt">Want to activate Monica Plus?</string>
-    <string name="qs_plus_activated_desc">Plus features are now available, you can continue using after initialization.</string>
-    <string name="qs_plus_prompt_desc">Need Plus themes, sync, or extensions? Activate now, or just finish.</string>
-    <string name="qs_open_monica_plus">Open Monica Plus</string>
     <string name="qs_yes">Yes</string>
     <string name="qs_no">No</string>
 
@@ -4096,7 +4052,6 @@
     <string name="attachments_delete">Remove</string>
 
     <string name="attachment_error_too_large">File too large. Limit is %1$s.</string>
-    <string name="attachment_error_quota_exceeded">Free accounts can attach up to 10 files per password. Upgrade to Plus to remove this limit.</string>
     <string name="attachment_error_premium_required">Bitwarden attachments require a Premium account.</string>
     <string name="attachment_error_offline">Network unavailable.</string>
     <string name="attachment_error_network">Network error (code %1$s).</string>
@@ -4105,7 +4060,6 @@
     <string name="attachment_error_kdbx_locked">KeePass database is locked.</string>
     <string name="attachment_error_kdbx_capacity">File is too large for this KeePass database.</string>
 
-    <string name="attachment_upgrade_plus_action">Go to Monica Plus</string>
     <string name="attachment_upgrade_bitwarden_action">Learn how to upgrade Bitwarden</string>
 
     <string name="attachment_kdbx_soft_limit_title">Large attachment</string>

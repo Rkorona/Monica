@@ -393,7 +393,7 @@ class ImportDestinationWriter(
                         attachments.addInlineAttachment(takagi.ru.monica.attachments.facade.AttachmentFacade.InlineUploadRequest(
                             owner = owner, source = AttachmentSource.KEEPASS,
                             fileName = attachment.fileName, mimeType = attachment.mimeType,
-                            bytes = bytes, isPlusActivated = SettingsManager(context).settingsFlow.first().isPlusActivated,
+                            bytes = bytes,
                             kdbxSoftLimitAccepted = false,
                             keepassContext = takagi.ru.monica.attachments.facade.AttachmentFacade.KeePassContext(id, uuid)))
                         attachments.forgetLocalAttachment(attachment.id)

@@ -435,12 +435,10 @@ fun TotpListContent(
         sharedTickSeconds,
         expiringRemainingSeconds,
         ui.isScreenResumed.value,
-        appSettings.isPlusActivated,
         appSettings.validatorVibrationEnabled
     ) {
         if (
             ui.isScreenResumed.value &&
-            appSettings.isPlusActivated &&
             appSettings.validatorVibrationEnabled &&
             ui.vibrationGate.shouldVibrate(sharedTickSeconds, expiringRemainingSeconds)
         ) {

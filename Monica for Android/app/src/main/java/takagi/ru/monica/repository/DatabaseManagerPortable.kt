@@ -176,10 +176,9 @@ internal suspend fun managerTransferPortable(repo: DatabaseManagerRepository, so
             }
         }
         val facade = AttachmentContainer.facade(repo.context)
-        val plus = SettingsManager(repo.context).settingsFlow.first().isPlusActivated
         attachmentBytes.forEach { (asset, bytes) ->
             facade.addInlineAttachment(AttachmentFacade.InlineUploadRequest(newOwner, AttachmentSource.LOCAL,
-                asset.fileName, asset.mimeType, bytes, plus))
+                asset.fileName, asset.mimeType, bytes))
         }
         writer.finish()
         check(writer.supplementalFailures == 0 && writer.uncommittedPasswordCount == 0 && writer.uncommittedSecureItemCount == 0) {

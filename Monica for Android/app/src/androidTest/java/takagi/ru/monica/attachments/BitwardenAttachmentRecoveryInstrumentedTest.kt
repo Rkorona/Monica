@@ -337,7 +337,7 @@ class BitwardenAttachmentRecoveryInstrumentedTest {
         loseUploadResponse = true
         assertTrue(runCatching { facade.addStreamAttachment(AttachmentFacade.StreamUploadRequest(
             owner, AttachmentSource.BITWARDEN, "synthetic private filename", "application/octet-stream",
-            plain.size.toLong(), openStream = { plain.inputStream() }, isPlusActivated = true, bitwardenContext = bw)) }.isFailure)
+            plain.size.toLong(), openStream = { plain.inputStream() }, bitwardenContext = bw)) }.isFailure)
         val staged = facade.list(owner).single()
         localFiles += requireNotNull(staged.localPath)
         assertEquals(AttachmentSource.LOCAL, staged.sourceEnum)
@@ -366,7 +366,7 @@ class BitwardenAttachmentRecoveryInstrumentedTest {
         failAfterRoomAdoption = true
         assertTrue(runCatching { facade.addStreamAttachment(AttachmentFacade.StreamUploadRequest(
             owner, AttachmentSource.BITWARDEN, "synthetic private filename", "application/octet-stream",
-            plain.size.toLong(), openStream = { plain.inputStream() }, isPlusActivated = true, bitwardenContext = bw)) }.isFailure)
+            plain.size.toLong(), openStream = { plain.inputStream() }, bitwardenContext = bw)) }.isFailure)
         active = true
         val row = facade.list(owner).single()
         assertEquals(AttachmentSource.BITWARDEN, row.sourceEnum)

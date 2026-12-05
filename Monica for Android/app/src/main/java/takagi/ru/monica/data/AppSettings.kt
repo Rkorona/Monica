@@ -21,10 +21,10 @@ enum class ColorScheme {
     HAYSTACKS,       // 干草堆
     ROUEN_CATHEDRAL, // 鲁昂大教堂
     PARLIAMENT_FOG,  // 国会大厦
-    CATPPUCCIN_LATTE,     // Catppuccin · Latte（Plus）
-    CATPPUCCIN_FRAPPE,    // Catppuccin · Frappé（Plus）
-    CATPPUCCIN_MACCHIATO, // Catppuccin · Macchiato（Plus）
-    CATPPUCCIN_MOCHA,     // Catppuccin · Mocha（Plus）
+    CATPPUCCIN_LATTE,     // Catppuccin · Latte
+    CATPPUCCIN_FRAPPE,    // Catppuccin · Frappé
+    CATPPUCCIN_MACCHIATO, // Catppuccin · Macchiato
+    CATPPUCCIN_MOCHA,     // Catppuccin · Mocha
     CUSTOM           // 自定义
 }
 
@@ -563,7 +563,6 @@ data class AppSettings(
     val notificationValidatorEnabled: Boolean = false, // 通知栏验证器开关
     val notificationValidatorAutoMatch: Boolean = false, // 通知栏验证器自动匹配
     val notificationValidatorId: Long = -1L, // 通知栏显示的验证器ID
-    val isPlusActivated: Boolean = false, // Plus是否已激活
     val stackCardMode: String = "AUTO", // 堆叠卡片模式
     val walletStackLoopEnabled: Boolean = false,
     val passwordGroupMode: String = "smart", // 密码分组模式

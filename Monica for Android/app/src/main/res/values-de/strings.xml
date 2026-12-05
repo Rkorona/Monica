@@ -2539,7 +2539,6 @@
     <string name="sync_backup_description">Datenbanken, Ordner und Sicherungen verwalten</string>
     <string name="sync_backup_local">Lokale Sicherung</string>
     <string name="sync_backup_cloud">Cloud-Synchronisierung</string>
-    <string name="sync_backup_plus_hint">Upgrade auf Monica Plus, um weitere Cloud-Synchronisierungsfunktionen freizuschalten</string>
 
     <string name="database_folder_management_title">Datenbankordnerverwaltung</string>
     <string name="folder_management_title">Ordnerverwaltung</string>
@@ -2671,31 +2670,9 @@
     <string name="error_opening_link">Fehler beim Öffnen des Links</string>
 
     <!-- Monica Plus -->
-    <string name="monica_plus_title">Monica Plus</string>
-    <string name="monica_plus_card_desc">Mit Monica Pass können Sie Monica Plus kostenlos aktivieren. Tippen Sie einfach auf „Aktivieren“. Unterstützen Sie die Entwicklung von Monica, wenn Sie können.</string>
-    <string name="click_to_pay">Jetzt bezahlen</string>
-    <string name="monica_plus_features_title">Plus-Funktionen</string>
-    <string name="monica_plus_features_placeholder">Weitere Funktionen folgen in Kürze...</string>
-    <string name="payment_page_title">Unterstützen Sie den Autor</string>
-    <string name="payment_qr_code_title">Zahlungscode QR</string>
-    <string name="free_donation_toggle">Benutzerdefinierter Betrag</string>
-    <string name="payment_kofi_link">ko-fi.com/joyinjoester</string>
-    <string name="payment_paid_button">Bezahlt · Plus aktivieren</string>
 
     <!-- Saison Plus Copy -->
-    <string name="plus_title">Monica Plus</string>
-    <string name="plus_subtitle_active">Aktiviert</string>
-    <string name="plus_subtitle_inactive">Entwicklung unterstützen</string>
-    <string name="plus_description">Mit Monica Pass können Sie Monica Plus kostenlos aktivieren. Tippen Sie einfach auf „Aktivieren“. Unterstützen Sie die Entwicklung von Monica, wenn Sie können.</string>
-    <string name="plus_activation_title">Plus-Status</string>
-    <string name="plus_status_activated">Aktiviert</string>
-    <string name="plus_payment_button">Jetzt bezahlen</string>
-    <string name="plus_features_title">Plus-Funktionen</string>
-    <string name="plus_feature_unlocked">Freigeschaltet</string>
-    <string name="plus_feature_locked">Plus erforderlich</string>
     <string name="cd_back">Zurück</string>
-    <string name="plus_thank_you">Vielen Dank für Ihre Unterstützung!</string>
-    <string name="plus_payment_links_title">Zahlungslinks</string>
 
     <!-- TOTP Association -->
     <string name="association_options">Verknüpfungsoptionen</string>
@@ -3335,8 +3312,6 @@
     <string name="extensions_password_field_customization_title">Passwortfeldanpassung hinzufügen</string>
     <string name="extensions_password_field_customization_desc">Anpassen, welche Feldkarten angezeigt werden</string>
     <string name="target_account">Zielkonto</string>
-    <string name="payment_platform_afdian">Afdian</string>
-    <string name="payment_platform_paypal">PayPal</string>
     <string name="password_field_customization_title">Passwortfeldanpassung hinzufügen</string>
     <string name="password_field_customization_notice">Deaktivierte Felder werden beim Hinzufügen oder Bearbeiten ausgeblendet.\n\nFelder mit vorhandenen Daten werden weiterhin angezeigt.</string>
     <string name="password_field_customization_system_fields">Systemfelder</string>
@@ -3699,18 +3674,6 @@
     <string name="local_keepass_select_key_file">Schlüsseldatei auswählen</string>
     <string name="local_keepass_no_key_file_selected">Keine Schlüsseldatei ausgewählt</string>
     <string name="local_keepass_key_file_selected">Schlüsseldatei ausgewählt</string>
-    <string name="plus_feature_premium_themes_title">Premium-Themen</string>
-    <string name="plus_feature_premium_themes_desc">Exklusive Themenpaletten wie Monet freischalten.</string>
-    <string name="plus_feature_notification_validator_title">Benachrichtigungs-Authentifikator</string>
-    <string name="plus_feature_notification_validator_desc">Pin TOTP-Codes im Benachrichtigungsschirm für schnellen Zugriff.</string>
-    <string name="plus_feature_validator_vibration_title">Authenticator-Vibration</string>
-    <string name="plus_feature_validator_vibration_desc">Vibrieren, bevor ein Code aktualisiert wird, damit Sie das Eingabefenster nicht verpassen.</string>
-    <string name="plus_feature_copy_next_code_title">Intelligentes Kopieren des nächsten Codes</string>
-    <string name="plus_feature_copy_next_code_desc">Wenn weniger als 5 Sekunden verbleiben, greift der Kopiervorgang automatisch auf den nächsten TOTP-Code.</string>
-    <string name="plus_feature_bitwarden_sync_title">Bitwarden-Synchronisierung</string>
-    <string name="plus_feature_bitwarden_sync_desc">Verbinden Sie Bitwarden, um Passwörter, Karten und andere Daten geräteübergreifend zu synchronisieren.</string>
-    <string name="plus_feature_keepass_webdav_title">KeePass WebDAV</string>
-    <string name="plus_feature_keepass_webdav_desc">Synchronisieren Sie KeePass-Daten (.kdbx) über WebDAV.</string>
     <string name="page_adjust_custom_title">Anpassung der Seitenanpassung</string>
     <string name="page_adjust_custom_subtitle">Passen Sie das Seitenlayout und das Anzeigeverhalten an</string>
     <string name="password_list_customization_title">Anpassung der Passwortliste</string>
@@ -3921,8 +3884,6 @@
     <string name="qs_step_password_card_subtitle">Entscheiden Sie, welche Informationen auf der Passwortkarte angezeigt werden</string>
     <string name="qs_step_authenticator_card_title">Anpassung der Authentifizierungskarte</string>
     <string name="qs_step_authenticator_card_subtitle">Informationen zur Authentifizierungskarte und Fortschrittsanzeige festlegen</string>
-    <string name="qs_step_monica_plus_title">Monica Plus</string>
-    <string name="qs_step_monica_plus_subtitle">Entscheiden Sie abschließend, ob weitere Erweiterungen aktiviert werden sollen</string>
     <string name="qs_finish_dialog_title">Initialisierung abgeschlossen</string>
     <string name="qs_finish_dialog_message">Alles klar. Sie können diese später in den Einstellungen ändern oder über Erweiterungen erneut öffnen.</string>
     <string name="qs_finish">Fertigstellen</string>
@@ -3994,11 +3955,6 @@
     <string name="qs_live_preview">Live-Vorschau</string>
     <string name="qs_preview_note_3_fields">Nur die ersten 3 der ausgewählten Felder werden auf der Karte angezeigt.</string>
     <string name="qs_authenticator_preview_note">Die Authentifizierungskarte wird in Echtzeit basierend auf diesen Feld- und Fortschrittseinstellungen angezeigt.</string>
-    <string name="qs_plus_activated">Monica Plus aktiviert</string>
-    <string name="qs_plus_prompt">Möchten Sie Monica Plus aktivieren?</string>
-    <string name="qs_plus_activated_desc">Plus-Funktionen sind jetzt verfügbar, das können Sie Nach der Initialisierung weiter verwenden.</string>
-    <string name="qs_plus_prompt_desc">Benötigen Sie Plus-Themen, Synchronisierung oder Erweiterungen? Jetzt aktivieren oder einfach beenden.</string>
-    <string name="qs_open_monica_plus">Monica Plus öffnen</string>
     <string name="qs_yes">Ja</string>
     <string name="qs_no">Nein</string>
 
@@ -4022,7 +3978,6 @@
     <string name="attachments_delete">Entfernen</string>
 
     <string name="attachment_error_too_large">Datei zu groß. Das Limit liegt bei %1$s.</string>
-    <string name="attachment_error_quota_exceeded">Kostenlose Konten können bis zu 10 Dateien pro Passwort anhängen. Führen Sie ein Upgrade auf Plus durch, um diese Beschränkung aufzuheben.</string>
     <string name="attachment_error_premium_required">Für Bitwarden-Anhänge ist ein Premium-Konto erforderlich.</string>
     <string name="attachment_error_offline">Netzwerk nicht verfügbar.</string>
     <string name="attachment_error_network">Netzwerkfehler (Code %1$s).</string>
@@ -4031,7 +3986,6 @@
     <string name="attachment_error_kdbx_locked">KeePass-Datenbank ist gesperrt.</string>
     <string name="attachment_error_kdbx_capacity">Datei ist zu groß für diese KeePass-Datenbank.</string>
 
-    <string name="attachment_upgrade_plus_action">Gehen Sie zu Monica Plus</string>
     <string name="attachment_upgrade_bitwarden_action">Erfahren Sie, wie Sie Bitwarden aktualisieren</string>
 
     <string name="attachment_kdbx_soft_limit_title">Großer Anhang</string>

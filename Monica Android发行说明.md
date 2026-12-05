@@ -4,6 +4,8 @@
 
 ## 中文
 
+- **移除 Monica Plus 付费页**：删除 Monica Plus 概览与打赏付款页面、设置里的入口和引导步骤，以及「Plus 功能」列表。附件数量上限、Bitwarden 同步入口、验证器震动与复制下一个验证码、Plus 专属配色和 Steam 迷你资料背景改为对所有人开放；原有已保存的配色和开关继续生效，附件与同步数据不做迁移或删除。
+
 - **Bitwarden 同步保护**：解密诊断定位到具体字段路径，不记录字段内容；更新前验证远端记录，遇到不可读字段时保留本地修改并停止上传，避免继续写回异常数据。
 
 - **自动填充选择页**：筛选摘要去除重复信息，推荐与普通密码列表采用更紧凑的 M3E 色块、分组圆角和按压反馈；横屏下搜索、筛选和列表共同滚动，避免顶部控件挤占列表空间，并保留大字号和减少动画设置。
@@ -13,6 +15,8 @@
 - **备份页面体验**：WebDAV 和共用备份页面适配宽屏分栏与手机布局；使用 M3E 色块分组、形状与弹簧反馈，收紧输入区域和主操作按钮，并优化大字号与从右到左语言显示。
 
 ## English
+
+- **Monica Plus removed**: The Plus overview, donation and unlock pages, their settings entries and setup step are gone, along with the Plus feature list. Attachment limits, Bitwarden sync, authenticator vibration and next-code copy, Plus-only palettes and the Steam mini-profile background are now available to everyone. Existing palettes, switches, attachments and sync data keep working without migration.
 
 - **Bitwarden sync protection**: Diagnostics identify the failing field path without recording its contents. Validate remote records before updating; retain local edits and stop uploads when a field cannot be authenticated.
 

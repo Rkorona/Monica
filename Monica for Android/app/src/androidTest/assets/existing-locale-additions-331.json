@@ -3621,18 +3621,8 @@
   },
   {
     "tag": "lzh",
-    "name": "exchange_skip_blob",
-    "expected": "%d × Passkey 含尚不支持之附加数据（credBlob / largeBlob）"
-  },
-  {
-    "tag": "lzh",
     "name": "exchange_skip_counter",
     "expected": "%d × Passkey 签名计数非零"
-  },
-  {
-    "tag": "lzh",
-    "name": "exchange_skip_extension",
-    "expected": "%d × Passkey 含未知或无效扩展"
   },
   {
     "tag": "lzh",
@@ -3643,11 +3633,6 @@
     "tag": "lzh",
     "name": "exchange_skip_payment",
     "expected": "%d × Passkey 须用尚不支持之支付扩展"
-  },
-  {
-    "tag": "lzh",
-    "name": "exchange_skip_prf",
-    "expected": "%d × Passkey 须用尚不支持之加密扩展（PRF / hmac-secret）"
   },
   {
     "tag": "lzh",
@@ -6216,11 +6201,6 @@
   },
   {
     "tag": "lzh",
-    "name": "plus_honesty_body",
-    "expected": "吾独以暇时维护 Monica Pass，**全然免费**，代码亦**尽皆开源**，君可随时观之。\n\n君之密钥与数据，**悉由君掌**；是否备份与同步，亦由君决。吾不得见，亦不以之牟利。\n\n若有助于君，欢迎**随意捐赠**。US$2 仅吾所荐，君可减之；多寡皆感。\n\n**不捐亦无妨，免费用之即可。**有人用之而以为善，于吾已足矣。"
-  },
-  {
-    "tag": "lzh",
     "name": "customization_group_cards",
     "expected": "卡片与卡包"
   },
@@ -6476,18 +6456,8 @@
   },
   {
     "tag": "vi",
-    "name": "exchange_skip_blob",
-    "expected": "%d × Passkey chứa dữ liệu bổ sung không được hỗ trợ (credBlob / largeBlob)"
-  },
-  {
-    "tag": "vi",
     "name": "exchange_skip_counter",
     "expected": "%d × Passkey có bộ đếm chữ ký khác 0"
-  },
-  {
-    "tag": "vi",
-    "name": "exchange_skip_extension",
-    "expected": "%d × Passkey có tiện ích mở rộng không xác định hoặc không hợp lệ"
   },
   {
     "tag": "vi",
@@ -6498,11 +6468,6 @@
     "tag": "vi",
     "name": "exchange_skip_payment",
     "expected": "%d × Passkey yêu cầu gia hạn thanh toán không được hỗ trợ"
-  },
-  {
-    "tag": "vi",
-    "name": "exchange_skip_prf",
-    "expected": "%d × Passkey yêu cầu tiện ích mở rộng mã hóa không được hỗ trợ (PRF / hmac-secret)"
   },
   {
     "tag": "vi",
@@ -9346,18 +9311,8 @@
   },
   {
     "tag": "ja",
-    "name": "exchange_skip_blob",
-    "expected": "%d × Passkey にはサポートされていない追加データが含まれています (credBlob / largeBlob)"
-  },
-  {
-    "tag": "ja",
     "name": "exchange_skip_counter",
     "expected": "%d × Passkey にはゼロ以外の署名カウンターがあります"
-  },
-  {
-    "tag": "ja",
-    "name": "exchange_skip_extension",
-    "expected": "%d × Passkey には不明または無効な拡張子があります"
   },
   {
     "tag": "ja",
@@ -9368,11 +9323,6 @@
     "tag": "ja",
     "name": "exchange_skip_payment",
     "expected": "%d × Passkey には、サポートされていない支払い延長が必要です"
-  },
-  {
-    "tag": "ja",
-    "name": "exchange_skip_prf",
-    "expected": "%d × Passkey には、サポートされていない暗号化拡張機能が必要です (PRF / hmac-secret)"
   },
   {
     "tag": "ja",
@@ -12216,18 +12166,8 @@
   },
   {
     "tag": "ru",
-    "name": "exchange_skip_blob",
-    "expected": "%d × Passkey содержит неподдерживаемые дополнительные данные (credBlob / largeBlob)"
-  },
-  {
-    "tag": "ru",
     "name": "exchange_skip_counter",
     "expected": "%d × Passkey имеет ненулевой счетчик подписи."
-  },
-  {
-    "tag": "ru",
-    "name": "exchange_skip_extension",
-    "expected": "%d × Passkey имеет неизвестное или недопустимое расширение."
   },
   {
     "tag": "ru",
@@ -12238,11 +12178,6 @@
     "tag": "ru",
     "name": "exchange_skip_payment",
     "expected": "%d × Passkey требует неподдерживаемого платежного расширения."
-  },
-  {
-    "tag": "ru",
-    "name": "exchange_skip_prf",
-    "expected": "%d × Passkey требует неподдерживаемого расширения шифрования (PRF / hmac-secret)"
   },
   {
     "tag": "ru",
@@ -15086,18 +15021,8 @@
   },
   {
     "tag": "ko",
-    "name": "exchange_skip_blob",
-    "expected": "%d × Passkey에 지원되지 않는 추가 데이터(credBlob / largeBlob)가 포함되어 있습니다."
-  },
-  {
-    "tag": "ko",
     "name": "exchange_skip_counter",
     "expected": "%d × Passkey에 0이 아닌 서명 카운터가 있습니다."
-  },
-  {
-    "tag": "ko",
-    "name": "exchange_skip_extension",
-    "expected": "%d × Passkey에 알 수 없거나 잘못된 확장자가 있습니다."
   },
   {
     "tag": "ko",
@@ -15108,11 +15033,6 @@
     "tag": "ko",
     "name": "exchange_skip_payment",
     "expected": "%d × Passkey에는 지원되지 않는 결제 확장 프로그램이 필요합니다."
-  },
-  {
-    "tag": "ko",
-    "name": "exchange_skip_prf",
-    "expected": "%d × Passkey에는 지원되지 않는 암호화 확장 프로그램(PRF / hmac-secret)이 필요합니다."
   },
   {
     "tag": "ko",
@@ -17956,18 +17876,8 @@
   },
   {
     "tag": "de",
-    "name": "exchange_skip_blob",
-    "expected": "%d × Passkey enthält nicht unterstützte zusätzliche Daten (credBlob / largeBlob)"
-  },
-  {
-    "tag": "de",
     "name": "exchange_skip_counter",
     "expected": "%d × Passkey hat einen Signaturzähler ungleich Null"
-  },
-  {
-    "tag": "de",
-    "name": "exchange_skip_extension",
-    "expected": "%d × Passkey hat eine unbekannte oder ungültige Erweiterung"
   },
   {
     "tag": "de",
@@ -17978,11 +17888,6 @@
     "tag": "de",
     "name": "exchange_skip_payment",
     "expected": "%d × Passkey erfordert eine nicht unterstützte Zahlungsverlängerung"
-  },
-  {
-    "tag": "de",
-    "name": "exchange_skip_prf",
-    "expected": "%d × Passkey erfordert eine nicht unterstützte Verschlüsselungserweiterung (PRF / hmac-secret)"
   },
   {
     "tag": "de",
@@ -20826,18 +20731,8 @@
   },
   {
     "tag": "es",
-    "name": "exchange_skip_blob",
-    "expected": "%d × Passkey contiene datos adicionales no admitidos (credBlob / largeBlob)"
-  },
-  {
-    "tag": "es",
     "name": "exchange_skip_counter",
     "expected": "%d × Passkey tiene un contador de firmas distinto de cero"
-  },
-  {
-    "tag": "es",
-    "name": "exchange_skip_extension",
-    "expected": "%d × Passkey tiene una extensión desconocida o no válida"
   },
   {
     "tag": "es",
@@ -20848,11 +20743,6 @@
     "tag": "es",
     "name": "exchange_skip_payment",
     "expected": "%d × Passkey requiere una extensión de pago no admitida"
-  },
-  {
-    "tag": "es",
-    "name": "exchange_skip_prf",
-    "expected": "%d × Passkey requiere una extensión de cifrado no compatible (PRF / hmac-secret)"
   },
   {
     "tag": "es",
@@ -23696,18 +23586,8 @@
   },
   {
     "tag": "fr",
-    "name": "exchange_skip_blob",
-    "expected": "%d × Passkey contient des données supplémentaires non prises en charge (credBlob / largeBlob)"
-  },
-  {
-    "tag": "fr",
     "name": "exchange_skip_counter",
     "expected": "%d × Passkey a un compteur de signature différent de zéro"
-  },
-  {
-    "tag": "fr",
-    "name": "exchange_skip_extension",
-    "expected": "%d × Passkey a une extension inconnue ou invalide"
   },
   {
     "tag": "fr",
@@ -23718,11 +23598,6 @@
     "tag": "fr",
     "name": "exchange_skip_payment",
     "expected": "%d × Passkey nécessite une extension de paiement non prise en charge"
-  },
-  {
-    "tag": "fr",
-    "name": "exchange_skip_prf",
-    "expected": "%d × Passkey nécessite une extension de chiffrement non prise en charge (PRF / hmac-secret)"
   },
   {
     "tag": "fr",
@@ -26556,18 +26431,8 @@
   },
   {
     "tag": "pl",
-    "name": "exchange_skip_blob",
-    "expected": "%d × Passkey zawiera nieobsługiwane dodatkowe dane (credBlob / largeBlob)"
-  },
-  {
-    "tag": "pl",
     "name": "exchange_skip_counter",
     "expected": "%d × Passkey ma niezerowy licznik podpisów"
-  },
-  {
-    "tag": "pl",
-    "name": "exchange_skip_extension",
-    "expected": "%d × Passkey ma nieznane lub nieprawidłowe rozszerzenie"
   },
   {
     "tag": "pl",
@@ -26578,11 +26443,6 @@
     "tag": "pl",
     "name": "exchange_skip_payment",
     "expected": "%d × Passkey wymaga nieobsługiwanego rozszerzenia płatności"
-  },
-  {
-    "tag": "pl",
-    "name": "exchange_skip_prf",
-    "expected": "%d × Passkey wymaga nieobsługiwanego rozszerzenia szyfrowania (PRF / hmac-secret)"
   },
   {
     "tag": "pl",
@@ -29436,18 +29296,8 @@
   },
   {
     "tag": "it",
-    "name": "exchange_skip_blob",
-    "expected": "%d × Passkey contiene dati aggiuntivi non supportati (credBlob / largeBlob)"
-  },
-  {
-    "tag": "it",
     "name": "exchange_skip_counter",
     "expected": "%d × Passkey ha un contatore di firme diverso da zero"
-  },
-  {
-    "tag": "it",
-    "name": "exchange_skip_extension",
-    "expected": "%d × Passkey ha un'estensione sconosciuta o non valida"
   },
   {
     "tag": "it",
@@ -29458,11 +29308,6 @@
     "tag": "it",
     "name": "exchange_skip_payment",
     "expected": "%d × Passkey richiede un'estensione di pagamento non supportata"
-  },
-  {
-    "tag": "it",
-    "name": "exchange_skip_prf",
-    "expected": "%d × Passkey richiede un'estensione di crittografia non supportata (PRF / hmac-secret)"
   },
   {
     "tag": "it",

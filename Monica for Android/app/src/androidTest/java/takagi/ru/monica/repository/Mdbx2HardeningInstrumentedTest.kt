@@ -320,8 +320,7 @@ class Mdbx2HardeningInstrumentedTest {
                     AttachmentFacade.UploadRequest(
                         owner = AttachmentOwner.password(passwordId),
                         source = AttachmentSource.LOCAL,
-                        uri = Uri.fromFile(sourceFile),
-                        isPlusActivated = true
+                        uri = Uri.fromFile(sourceFile)
                     )
                 )
             }

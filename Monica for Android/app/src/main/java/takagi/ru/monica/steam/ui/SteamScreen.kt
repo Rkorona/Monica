@@ -2163,7 +2163,6 @@ private fun SteamCodeContent(
                         val totpItem = remember(account) { account.toSteamTotpUiItem() }
                         val totpData = remember(account) { account.toSteamTotpUiData() }
                         val miniProfileBackgroundRequested =
-                            appSettings.isPlusActivated &&
                             appSettings.steamMiniProfileBackgroundEnabled &&
                             account.hasRealSteamId
                         var miniProfileBackgroundAvailable by remember(
@@ -2295,7 +2294,6 @@ private fun SteamAccountDetailContent(
     val totpItem = remember(account) { account.toSteamTotpUiItem() }
     val totpData = remember(account) { account.toSteamTotpUiData() }
     val miniProfileBackgroundRequested =
-        appSettings.isPlusActivated &&
         appSettings.steamMiniProfileBackgroundEnabled &&
         account.hasRealSteamId
     var miniProfileBackgroundAvailable by remember(

@@ -3,8 +3,8 @@ package takagi.ru.monica.ui.screens
 import android.content.Context
 
 /** Automatically indexes every UI setting definition, with no page rendering or preference reads. */
-internal fun settingsSearchEntries(context: Context, isPlusActivated: Boolean = false): List<SettingsSearchEntry> =
-    Setting.entries.filter { !it.legacyOnly && (!it.plusOnly || isPlusActivated) }.map { setting ->
+internal fun settingsSearchEntries(context: Context): List<SettingsSearchEntry> =
+    Setting.entries.filter { !it.legacyOnly }.map { setting ->
         SettingsSearchEntry(
             id = context.resources.getResourceEntryName(setting.titleRes),
             title = context.getString(setting.titleRes),
@@ -13,8 +13,7 @@ internal fun settingsSearchEntries(context: Context, isPlusActivated: Boolean = 
             route = setting.route,
             focusTitleRes = setting.focusTitleRes,
             keywords = (listOf(setting.keywords) + setting.relatedText.map { context.getString(it) } +
-                Setting.entries.filter { child -> child != setting && !child.legacyOnly && setting.titleRes in child.path &&
-                    (!child.plusOnly || isPlusActivated) }.flatMap { child ->
+                Setting.entries.filter { child -> child != setting && !child.legacyOnly && setting.titleRes in child.path }.flatMap { child ->
                     listOf(context.getString(child.titleRes),
                         if (child.summaryRes == 0) "" else context.getString(child.summaryRes))
                 }).joinToString(" "),

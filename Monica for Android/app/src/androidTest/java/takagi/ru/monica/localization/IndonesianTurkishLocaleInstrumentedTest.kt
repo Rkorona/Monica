@@ -103,7 +103,7 @@ class IndonesianTurkishLocaleInstrumentedTest {
             val localized = LocaleHelper.setLocale(context, language)
             val contract = JSONArray(instrumentation.context.assets.open("idtr-${language.name}-resource-contract.json")
                 .bufferedReader().use { it.readText() })
-            assertTrue("Complete current resource contract", contract.length() > 7_300)
+            assertTrue("Complete current resource contract", contract.length() > 7_200)
             repeat(contract.length()) { index ->
                 val entry = contract.getJSONObject(index)
                 val name = entry.getString("name")

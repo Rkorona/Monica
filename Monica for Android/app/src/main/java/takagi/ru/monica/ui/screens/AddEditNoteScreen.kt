@@ -659,7 +659,6 @@ fun AddEditNoteScreen(
                         context = context,
                         owner = AttachmentOwner.secureItem(newId),
                         pendingDrafts = pendingAttachmentDrafts,
-                        isPlusActivated = appSettings.isPlusActivated,
                         attachmentSource = when {
                             savedBitwardenContext != null -> AttachmentSource.BITWARDEN
                             savedKeePassContext != null -> AttachmentSource.KEEPASS
@@ -726,7 +725,6 @@ fun AddEditNoteScreen(
         embeddedAttachmentsContent?.invoke()
         AttachmentsEditSection(
             owner = attachmentOwnerItem?.let { AttachmentOwner.secureItem(it.id) },
-            isPlusActivated = appSettings.isPlusActivated,
             attachmentSource = when {
                 attachmentOwnerItem?.bitwardenVaultId != null -> AttachmentSource.BITWARDEN
                 attachmentOwnerItem?.keepassDatabaseId != null -> AttachmentSource.KEEPASS

@@ -131,7 +131,6 @@ fun SettingsScreen(
     onNavigateToDeveloperSettings: () -> Unit = {},
     onNavigateToPermissionManagement: () -> Unit = {},
     onNavigateToOpenSourceLicenses: () -> Unit = {},
-    onNavigateToMonicaPlus: () -> Unit = {},
     onNavigateToExtensions: () -> Unit = {},
     onNavigateToPageCustomization: () -> Unit = {},
     onNavigateToMdbx: () -> Unit = {},
@@ -322,13 +321,12 @@ fun SettingsScreen(
     }
     BackHandler(enabled = isSettingsSearchActive, onBack = closeSettingsSearch)
     val searchLocale = LocalConfiguration.current.locales.toLanguageTags()
-    val searchEntries = remember(context, searchLocale, settings.isPlusActivated) {
-        settingsSearchEntries(context, settings.isPlusActivated)
+    val searchEntries = remember(context, searchLocale) {
+        settingsSearchEntries(context)
     }
     val searchResults = remember(settingsSearchQuery, searchEntries) {
         searchSettings(searchEntries, settingsSearchQuery)
     }
-    val showMonicaPlusCard = !settings.isPlusActivated
     val showSecurityAnalysisCard = settingsSearchQuery.isBlank()
     val showMasterPasswordLockingItem = true
     val showScreenshotProtectionItem = true
@@ -464,18 +462,6 @@ fun SettingsScreen(
 
             batchTransferProgress?.let { progress ->
                 PasswordBatchTransferProgressCard(progress = progress)
-            }
-
-            // Monica Plus card is moved to Extensions page after activation.
-            if (showMonicaPlusCard) {
-                takagi.ru.monica.ui.components.MonicaPlusCard(
-                    isPlusActivated = settings.isPlusActivated,
-                    onClick = {
-                        android.util.Log.d("SettingsScreen", "Monica Plus card clicked")
-                        onNavigateToMonicaPlus()
-                    },
-                    modifier = getSharedModifier("monica_plus_card")
-                )
             }
 
             if (showSecuritySection) {

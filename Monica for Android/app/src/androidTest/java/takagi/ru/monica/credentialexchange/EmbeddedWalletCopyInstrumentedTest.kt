@@ -54,7 +54,7 @@ class EmbeddedWalletCopyInstrumentedTest {
             repeat(2) { index ->
                 val entry = PasswordEntry(title = "${fixture.prefix}-target-$index", username = "", password = "", website = "")
                 val targetId = fixture.db.passwordEntryDao().insertPasswordEntry(entry)
-                repeat(2) { store.persist(entry.copy(id = targetId), listOf(copy.snapshot), true) }
+                repeat(2) { store.persist(entry.copy(id = targetId), listOf(copy.snapshot)) }
                 val actual = facade.list(AttachmentOwner.password(targetId))
                 assertEquals(2, actual.size)
                 val payload = actual.single { it.fileName == copy.snapshot.assets.single { asset -> asset.displayName == "full-statement.bin" }.name }
@@ -141,7 +141,7 @@ class EmbeddedWalletCopyInstrumentedTest {
                 assertFalse(model.getCustomFieldsByEntryIdSync(id).any { EmbeddedWalletContent.isMetadata(it.title) })
                 val entry = requireNotNull(model.getPasswordEntryById(id))
                 stage = "persist assets destination $index"
-                store.persist(entry, listOf(prepared.snapshot), true)
+                store.persist(entry, listOf(prepared.snapshot))
                 stage = "publish destination $index"
                 model.publishEmbeddedContent(id, requireNotNull(deferred.commit(id)))
                 val saved = requireNotNull(model.getPasswordEntryById(id))

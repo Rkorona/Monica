@@ -85,7 +85,7 @@ class AttachmentEditorDesignTest {
         try {
             compose.setContent { MaterialTheme {
                 EntryContentPanel(PasswordContentSection.ATTACHMENTS, "", true, {}) {
-                    AttachmentsEditSection(passwordId = ownerId, isPlusActivated = true)
+                    AttachmentsEditSection(passwordId = ownerId)
                 }
             } }
             compose.onNodeWithTag("attachment_add").performScrollTo().performClick()
@@ -109,7 +109,7 @@ class AttachmentEditorDesignTest {
             AttachmentPendingDraft(Uri.parse("content://synthetic/two"), "照片.jpg", 4096))
         compose.setContent { MaterialTheme { Surface {
             EntryContentPanel(PasswordContentSection.ATTACHMENTS, "", true, {}) {
-                AttachmentsEditSection(passwordId = -1, isPlusActivated = false, pendingDrafts = drafts)
+                AttachmentsEditSection(passwordId = -1, pendingDrafts = drafts)
             }
         } } }
         compose.onNodeWithTag("attachment_remove_draft:0").performScrollTo().performClick()

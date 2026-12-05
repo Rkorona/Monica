@@ -41,11 +41,11 @@ import java.io.OutputStream
 /**
  * 附件子系统对 ViewModel 的唯一入口。
  *
- * Facade 不自己持有账户状态（Plus、Bitwarden premium、kdbx 解锁态等），这些由调用方在
+ * Facade 不自己持有账户状态（Bitwarden premium、kdbx 解锁态等），这些由调用方在
  * [UploadRequest] 或 [BitwardenContext] 中显式传入，避免把附件逻辑与业务模块互锁。
  *
  * 职责分工：
- * - Quota / Size 校验：[AttachmentQuotaPolicy]、[AttachmentSizeValidator]
+ * - Size 校验：[AttachmentSizeValidator]
  * - 字节加解密：executor 层（Local / Bitwarden / KeePass）
  * - Room 事务：通过 [AttachmentRepository]
  *
@@ -100,7 +100,6 @@ class AttachmentFacade(
         val owner: AttachmentOwner,
         val source: AttachmentSource,
         val uri: Uri,
-        val isPlusActivated: Boolean,
         val bitwardenPremium: Boolean = true,
         val kdbxSoftLimitAccepted: Boolean = false,
         val bitwardenContext: BitwardenContext? = null,
@@ -113,7 +112,6 @@ class AttachmentFacade(
         val fileName: String,
         val mimeType: String,
         val bytes: ByteArray,
-        val isPlusActivated: Boolean,
         val bitwardenPremium: Boolean = true,
         val kdbxSoftLimitAccepted: Boolean = false,
         val bitwardenContext: BitwardenContext? = null,
@@ -127,7 +125,6 @@ class AttachmentFacade(
         val mimeType: String,
         val sizeBytes: Long,
         val openStream: () -> java.io.InputStream,
-        val isPlusActivated: Boolean,
         val bitwardenPremium: Boolean = true,
         val kdbxSoftLimitAccepted: Boolean = false,
         val bitwardenContext: BitwardenContext? = null,
@@ -217,11 +214,7 @@ class AttachmentFacade(
      */
     suspend fun addAttachment(request: UploadRequest): Attachment = withContext(Dispatchers.IO) {
         try {
-            // 1. Quota（仅本地/Bitwarden/KeePass 都一致地受 Plus 限制）
-            val existingCount = repository.countActive(request.owner)
-            AttachmentQuotaPolicy.check(existingCount, request.isPlusActivated)?.let { throw it }
-
-            // 2. Size / 类型上限
+            // 1. Size / 类型上限
             val meta = AttachmentUriMetadata.resolve(context, request.uri)
             if (meta.sizeBytes >= 0) {
                 val validation = AttachmentSizeValidator.validate(
@@ -363,14 +356,12 @@ class AttachmentFacade(
     /** Adds a small in-memory payload without materializing plaintext in a temporary file. */
     suspend fun addInlineAttachment(request: InlineUploadRequest): Attachment = addStreamAttachment(
         StreamUploadRequest(request.owner, request.source, request.fileName, request.mimeType,
-            request.bytes.size.toLong(), { request.bytes.inputStream() }, request.isPlusActivated,
+            request.bytes.size.toLong(), { request.bytes.inputStream() },
             request.bitwardenPremium, request.kdbxSoftLimitAccepted, request.bitwardenContext, request.keepassContext)
     )
 
     suspend fun addStreamAttachment(request: StreamUploadRequest): Attachment =
         withContext(Dispatchers.IO) {
-            val existingCount = repository.countActive(request.owner)
-            AttachmentQuotaPolicy.check(existingCount, request.isPlusActivated)?.let { throw it }
             when (
                 val validation = AttachmentSizeValidator.validate(
                     sizeBytes = request.sizeBytes,

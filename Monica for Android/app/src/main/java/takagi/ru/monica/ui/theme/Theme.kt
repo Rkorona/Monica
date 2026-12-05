@@ -450,7 +450,7 @@ private val GreyStyleDarkColorScheme = darkColorScheme(
 )
 
 // ============================================
-// 🐱 Catppuccin (Plus)
+// 🐱 Catppuccin
 // ============================================
 private val CatLatteLightColorScheme = lightColorScheme(
     primary = CatLattePrimary,

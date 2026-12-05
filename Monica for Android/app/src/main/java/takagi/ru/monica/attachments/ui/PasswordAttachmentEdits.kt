@@ -23,12 +23,12 @@ class PasswordAttachmentEdits(context: Context) {
     private val queue = BitwardenImportAttachmentQueue(context)
     private val bitwarden = BitwardenRepository.getInstance(context)
 
-    suspend fun persist(passwordId: Long, uri: Uri, isPlusActivated: Boolean, acceptSoftLimit: Boolean) = withContext(Dispatchers.IO) {
+    suspend fun persist(passwordId: Long, uri: Uri, acceptSoftLimit: Boolean) = withContext(Dispatchers.IO) {
         val entry = requireNotNull(database.passwordEntryDao().getPasswordEntryById(passwordId))
         check(!entry.isDeleted)
         val vaultId = entry.bitwardenVaultId
         if (vaultId != null) {
-            queue.stagePasswordAttachment(vaultId, passwordId, uri, isPlusActivated)
+            queue.stagePasswordAttachment(vaultId, passwordId, uri)
             // The durable intent is already acknowledged; scheduler failure must not invite
             // re-selecting the same file and creating another local attachment.
             runCatching { bitwarden.requestLocalMutationSync(vaultId) }
@@ -39,7 +39,7 @@ class PasswordAttachmentEdits(context: Context) {
             facade.addAttachment(AttachmentFacade.UploadRequest(
                 owner = AttachmentOwner.password(passwordId),
                 source = if (keepassContext != null) AttachmentSource.KEEPASS else AttachmentSource.LOCAL,
-                uri = uri, isPlusActivated = isPlusActivated, keepassContext = keepassContext,
+                uri = uri, keepassContext = keepassContext,
                 kdbxSoftLimitAccepted = acceptSoftLimit
             ))
         }

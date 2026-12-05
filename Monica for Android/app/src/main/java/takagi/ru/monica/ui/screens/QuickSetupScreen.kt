@@ -182,7 +182,6 @@ fun QuickSetupScreen(
     onOpenWebDavBackup: () -> Unit,
     onOpenLocalKeePass: () -> Unit,
     onOpenImportData: (fromApps: Boolean) -> Unit,
-    onOpenMonicaPlus: () -> Unit,
 ) {
     val settings by settingsViewModel.settings.collectAsState()
     val steps = QuickSetupStep.entries
@@ -346,9 +345,6 @@ fun QuickSetupScreen(
                                     SetupActionCard(Icons.Default.UploadFile,
                                         stringResource(R.string.qs_step_data_import_title), stringResource(R.string.qs_data_optional),
                                         stringResource(R.string.qs_go_import), { stepIndex = QuickSetupStep.DATA_IMPORT.ordinal }, 2, 3)
-                                }
-                                SetupExpandableGroup(stringResource(R.string.qs_step_monica_plus_title), Icons.Default.AutoAwesome) {
-                                    MonicaPlusStep(settings.isPlusActivated, onOpenMonicaPlus)
                                 }
                             }
                         }
@@ -1023,35 +1019,6 @@ private fun AuthenticatorCardLivePreview(
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )
-    }
-}
-
-@Composable
-private fun MonicaPlusStep(
-    isPlusActivated: Boolean,
-    onOpenMonicaPlus: () -> Unit
-) {
-    Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        Text(
-            text = stringResource(if (isPlusActivated) R.string.qs_plus_activated else R.string.qs_plus_prompt),
-            style = MaterialTheme.typography.headlineSmall,
-            fontWeight = FontWeight.Bold
-        )
-        Text(
-            text = stringResource(if (isPlusActivated) R.string.qs_plus_activated_desc else R.string.qs_plus_prompt_desc),
-            style = MaterialTheme.typography.bodyLarge,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
-        )
-        if (!isPlusActivated) {
-            Button(
-                onClick = onOpenMonicaPlus,
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                Text(stringResource(R.string.qs_open_monica_plus))
-                Spacer(modifier = Modifier.width(4.dp))
-                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null)
-            }
-        }
     }
 }
 

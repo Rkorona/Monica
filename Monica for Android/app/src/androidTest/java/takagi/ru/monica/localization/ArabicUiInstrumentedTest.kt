@@ -259,7 +259,7 @@ class ArabicUiInstrumentedTest(private val selectedLanguage: Language, private v
                     settingsViewModel = viewModel, securityManager = securityManager,
                     onSkip = {}, onFinish = {}, onOpenMasterPassword = {}, onOpenSecurityQuestions = {},
                     onOpenAutofillSettings = {}, onOpenBitwardenSettings = {}, onOpenWebDavBackup = {},
-                    onOpenLocalKeePass = {}, onOpenImportData = {}, onOpenMonicaPlus = {},
+                    onOpenLocalKeePass = {}, onOpenImportData = {},
                 )
             }
         }

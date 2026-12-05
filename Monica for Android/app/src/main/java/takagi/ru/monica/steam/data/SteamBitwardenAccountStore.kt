@@ -415,7 +415,6 @@ class SteamBitwardenAccountStore(
                     fileName = SteamExternalMaFileContract.attachmentFileName(account),
                     mimeType = SteamExternalMaFileContract.MIME_TYPE,
                     bytes = bytes,
-                    isPlusActivated = true,
                     bitwardenPremium = bitwardenPremium,
                     bitwardenContext = context
                 )

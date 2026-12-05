@@ -719,7 +719,6 @@ fun AddEditBankCardScreen(
                             context = context,
                             owner = AttachmentOwner.secureItem(newId),
                             pendingDrafts = pendingAttachmentDrafts,
-                            isPlusActivated = appSettings.isPlusActivated,
                             attachmentSource = when {
                                 savedBitwardenContext != null -> AttachmentSource.BITWARDEN
                                 savedKeePassContext != null -> AttachmentSource.KEEPASS
@@ -880,7 +879,6 @@ fun AddEditBankCardScreen(
             embeddedAttachmentsContent?.invoke()
             AttachmentsEditSection(
                 owner = existingCardItem?.let { AttachmentOwner.secureItem(it.id) },
-                isPlusActivated = appSettings.isPlusActivated,
                 attachmentSource = when {
                     existingCardItem?.bitwardenVaultId != null -> AttachmentSource.BITWARDEN
                     existingCardItem?.keepassDatabaseId != null -> AttachmentSource.KEEPASS

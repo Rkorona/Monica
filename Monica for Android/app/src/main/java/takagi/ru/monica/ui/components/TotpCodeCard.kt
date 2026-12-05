@@ -234,8 +234,7 @@ fun TotpCodeCard(
 
     // 判断是否复制下一个验证码
     val codeToCopy = remember(currentCode, nextCode, remainingSeconds, settings.copyNextCodeWhenExpiring, totpData.otpType) {
-        if (settings.isPlusActivated &&
-            settings.copyNextCodeWhenExpiring &&
+        if (settings.copyNextCodeWhenExpiring &&
             totpData.otpType != OtpType.HOTP && 
             remainingSeconds in 1..5) {
             nextCode

@@ -90,7 +90,6 @@ class CardFaceAttachmentManager(
                         fileName = newName,
                         mimeType = CardFaceAttachment.MIME_TYPE,
                         bytes = bytesToSave,
-                        isPlusActivated = true,
                         bitwardenPremium = bitwardenVault?.let { vault ->
                             bitwardenRepository?.isVaultPremium(vault.id) == true
                         } ?: true,

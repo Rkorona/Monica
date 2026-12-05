@@ -21,7 +21,7 @@ internal class EmbeddedWalletDraftStore(context: Context) : Closeable {
     fun pendingIds(): Set<String> = drafts.keys.toSet()
     override fun close() { drafts.values.forEach { it.close() }; drafts.clear() }
 
-    suspend fun persist(entry: PasswordEntry, snapshots: List<EmbeddedWalletContent.Snapshot>, plus: Boolean) = withContext(Dispatchers.IO) {
+    suspend fun persist(entry: PasswordEntry, snapshots: List<EmbeddedWalletContent.Snapshot>) = withContext(Dispatchers.IO) {
         val pending = snapshots.mapNotNull { drafts[it.id] }
         if (pending.isEmpty()) return@withContext
         val facade = AttachmentContainer.facade(context)
@@ -56,7 +56,7 @@ internal class EmbeddedWalletDraftStore(context: Context) : Closeable {
                 facade.addStreamAttachment(AttachmentFacade.StreamUploadRequest(
                     owner = owner, source = when { bw != null -> AttachmentSource.BITWARDEN; kp != null -> AttachmentSource.KEEPASS; else -> AttachmentSource.LOCAL },
                     fileName = asset.name, mimeType = asset.mimeType, sizeBytes = asset.size,
-                    openStream = { prepared.assets.open(asset.name) }, isPlusActivated = plus,
+                    openStream = { prepared.assets.open(asset.name) },
                     bitwardenContext = bw, keepassContext = kp,
                     bitwardenPremium = entry.bitwardenVaultId?.let { takagi.ru.monica.bitwarden.BitwardenVaultPremiumStore.isPremium(context, it) } ?: true
                 ))

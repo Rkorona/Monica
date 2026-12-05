@@ -74,7 +74,7 @@ class PasswordAttachmentEditsInstrumentedTest {
             val facade = AttachmentContainer.facade(context)
             val uri = Uri.fromFile(file())
             val preexisting = facade.addAttachment(AttachmentFacade.UploadRequest(owner, AttachmentSource.LOCAL, uri, true))
-            PasswordAttachmentEdits(context).persist(id, uri, true, false)
+            PasswordAttachmentEdits(context).persist(id, uri, false)
             val queued = facade.list(owner).single { it.id != preexisting.id }
             assertEquals(setOf(queued.id.toString()), pending(vaultId))
             assertNull(db.passwordEntryDao().getPasswordEntryById(id)!!.bitwardenCipherId)
@@ -109,7 +109,7 @@ class PasswordAttachmentEditsInstrumentedTest {
             val vaultId = bitwarden().databaseId
             BitwardenVaultPremiumStore.setPremium(context, vaultId, true)
             val id = parent(vaultId)
-            PasswordAttachmentEdits(context).persist(id, Uri.fromFile(file()), true, false)
+            PasswordAttachmentEdits(context).persist(id, Uri.fromFile(file()), false)
             syncParents(vaultId)
             remote.rejectAttachments = true
             syncAttachments(vaultId)
@@ -132,10 +132,10 @@ class PasswordAttachmentEditsInstrumentedTest {
             val id = parent(vaultId)
             val edits = PasswordAttachmentEdits(context)
             val uri = Uri.fromFile(file())
-            assertTrue(runCatching { edits.persist(id, uri, true, false) }.exceptionOrNull() is AttachmentError.PremiumRequired)
+            assertTrue(runCatching { edits.persist(id, uri, false) }.exceptionOrNull() is AttachmentError.PremiumRequired)
             BitwardenVaultPremiumStore.setPremium(context, vaultId, true)
             BitwardenRepository.getInstance(context).lock(vaultId)
-            assertTrue(runCatching { edits.persist(id, uri, true, false) }.exceptionOrNull() is AttachmentError.BitwardenLocked)
+            assertTrue(runCatching { edits.persist(id, uri, false) }.exceptionOrNull() is AttachmentError.BitwardenLocked)
             assertTrue(AttachmentContainer.facade(context).list(AttachmentOwner.password(id)).isEmpty())
             assertTrue(pending(vaultId).isEmpty())
         } } finally { f.close() }
@@ -150,8 +150,8 @@ class PasswordAttachmentEditsInstrumentedTest {
             val moved = parent(first)
             val deleted = parent(first)
             val edits = PasswordAttachmentEdits(context)
-            edits.persist(moved, Uri.fromFile(file()), true, false)
-            edits.persist(deleted, Uri.fromFile(file("deleted.bin")), true, false)
+            edits.persist(moved, Uri.fromFile(file()), false)
+            edits.persist(deleted, Uri.fromFile(file("deleted.bin")), false)
             val dao = db.passwordEntryDao()
             dao.updatePasswordEntry(dao.getPasswordEntryById(moved)!!.copy(bitwardenVaultId = second))
             dao.updatePasswordEntry(dao.getPasswordEntryById(deleted)!!.copy(isDeleted = true))
@@ -173,7 +173,7 @@ class PasswordAttachmentEditsInstrumentedTest {
             val vaultId = bitwarden().databaseId
             BitwardenVaultPremiumStore.setPremium(context, vaultId, true)
             val id = parent(vaultId)
-            PasswordAttachmentEdits(context).persist(id, Uri.fromFile(file()), true, false)
+            PasswordAttachmentEdits(context).persist(id, Uri.fromFile(file()), false)
             syncParents(vaultId)
             val deleted = mutableListOf<String>()
             server.dispatcher = object : Dispatcher() {
@@ -205,7 +205,7 @@ class PasswordAttachmentEditsInstrumentedTest {
             BitwardenVaultPremiumStore.setPremium(context, vaultId, true)
             val id = parent(vaultId)
             val edits = PasswordAttachmentEdits(context)
-            edits.persist(id, Uri.fromFile(file()), true, false)
+            edits.persist(id, Uri.fromFile(file()), false)
             val facade = AttachmentContainer.facade(context)
             edits.remove(id, facade.list(AttachmentOwner.password(id)).single().id)
             syncParents(vaultId)
