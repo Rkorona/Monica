@@ -187,16 +187,13 @@ jobs:
             echo '| --- | --- | --- | --- |'
           } >> "$GITHUB_STEP_SUMMARY"
 
+          arm64_found=0
+          armv7_found=0
           for apk in "${apks[@]}"; do
             entries="$(unzip -Z1 "$apk")"
-            grep -qx 'lib/arm64-v8a/libmonica_rust_jni.so' <<< "$entries" || {
-              echo "::error title=Rust JNI 缺失::${apk} 未包含 arm64-v8a 原生库。"
-              exit 1
-            }
-            grep -qx 'lib/armeabi-v7a/libmonica_rust_jni.so' <<< "$entries" || {
-              echo "::error title=Rust JNI 缺失::${apk} 未包含 armeabi-v7a 原生库。"
-              exit 1
-            }
+            # APKs may be split per ABI, so check the union across all artifacts.
+            if grep -qx 'lib/arm64-v8a/libmonica_rust_jni.so' <<< "$entries"; then arm64_found=1; fi
+            if grep -qx 'lib/armeabi-v7a/libmonica_rust_jni.so' <<< "$entries"; then armv7_found=1; fi
 
             signed="未签名"
             if [ -n "$apksigner" ] && "$apksigner" verify "$apk" > /dev/null 2>&1; then
@@ -210,11 +207,20 @@ jobs:
             echo "| \`$(basename "$apk")\` | ${mib} MiB | \`$sha\` | $signed |" >> "$GITHUB_STEP_SUMMARY"
           done
 
+          test "$arm64_found" -eq 1 || {
+            echo "::error title=Rust JNI 缺失::没有 APK 包含 arm64-v8a 原生库。"
+            exit 1
+          }
+          test "$armv7_found" -eq 1 || {
+            echo "::error title=Rust JNI 缺失::没有 APK 包含 armeabi-v7a 原生库。"
+            exit 1
+          }
+
           printf '%s\n' "${apks[@]}" | xargs sha256sum > "$RUNNER_TEMP/checksums.txt"
           cat "$RUNNER_TEMP/checksums.txt"
 
       - name: Upload Debug APK
-        if: github.event_name == 'push' || inputs.build_debug
+        if: always() && (github.event_name == 'push' || inputs.build_debug)
         uses: actions/upload-artifact@v7
         with:
           name: monica-debug-apk
@@ -225,7 +231,7 @@ jobs:
           if-no-files-found: error
 
       - name: Upload Release APK
-        if: github.event_name == 'push' || inputs.build_release
+        if: always() && (github.event_name == 'push' || inputs.build_release)
         uses: actions/upload-artifact@v7
         with:
           name: monica-release-apk
